@@ -1,11 +1,11 @@
 {
-  "updated": "2026-11-27",
-  "stock_summary": "🟢 0 BUY | 🌀 0 ACCUMULATE | 🟡 5 HOLD | 🔶 0 TRIM | 🔴 0 SELL | 🏆 Top: MGNI (5.9), VRTX (5.1), HALO (4.6)",
-  "etf_summary": "🟢 0 BUY | 🌀 0 ACCUMULATE | 🟡 15 HOLD | 🔶 0 TRIM | 🔴 0 SELL | 🏆 Top: XDWH.DE (6.6), USPY.DE (6.1), EWSP.AS (5.4) | 🤖 LLM 18/30 mislukt (2.91% gewicht neutraal)",
+  "updated": "2026-11-30",
+  "stock_summary": "🟢 0 BUY | 🌀 0 ACCUMULATE | 🟡 7 HOLD | 🔶 0 TRIM | 🔴 0 SELL | ⚠️ Healthcare 4/7 (57%) — sectorconcentratie risico! | 🏆 Top: MGNI (6.4), AMRX (6.3), VRTX (5.6)",
+  "etf_summary": "🟢 0 BUY | 🌀 0 ACCUMULATE | 🟡 15 HOLD | 🔶 0 TRIM | 🔴 0 SELL | 🏆 Top: XDWH.DE (6.6), USPY.DE (6.5), EWSP.AS (5.7) | 🤖 LLM 17/30 mislukt (2.75% gewicht neutraal)",
   "stock_distribution": {
     "BUY": 0,
     "ACCUMULATE": 0,
-    "HOLD": 5,
+    "HOLD": 7,
     "TRIM": 0,
     "SELL": 0,
     "CONFLICT": 0
@@ -22,35 +22,49 @@
       "ticker": "MGNI",
       "name": "Magnite, Inc.",
       "advice": "HOLD",
-      "score": 5.87,
+      "score": 6.42,
+      "confidence": "MEDIUM"
+    },
+    {
+      "ticker": "AMRX",
+      "name": "Amneal Pharmaceuticals, Inc.",
+      "advice": "HOLD",
+      "score": 6.27,
       "confidence": "MEDIUM"
     },
     {
       "ticker": "VRTX",
       "name": "Vertex Pharmaceuticals Incorpor",
       "advice": "HOLD",
-      "score": 5.11,
+      "score": 5.56,
+      "confidence": "HIGH"
+    },
+    {
+      "ticker": "URBN",
+      "name": "Urban Outfitters, Inc.",
+      "advice": "HOLD",
+      "score": 5.4,
       "confidence": "HIGH"
     },
     {
       "ticker": "HALO",
       "name": "",
       "advice": "HOLD",
-      "score": 4.61,
+      "score": 5.23,
       "confidence": "MEDIUM"
     },
     {
-      "ticker": "URBN",
-      "name": "Urban Outfitters, Inc.",
+      "ticker": "THC",
+      "name": "Tenet Healthcare Corporation",
       "advice": "HOLD",
-      "score": 4.56,
+      "score": 4.82,
       "confidence": "MEDIUM"
     },
     {
       "ticker": "SMFG",
       "name": "",
       "advice": "HOLD",
-      "score": 4.38,
+      "score": 4.08,
       "confidence": "MEDIUM"
     }
   ],
@@ -67,15 +81,15 @@
       "ticker": "USPY.DE",
       "name": "L&G Cybersecurity Acc",
       "advice": "HOLD",
-      "score": 6.14,
+      "score": 6.46,
       "theme": "TECH-THEMATIC",
-      "confidence": "HIGH"
+      "confidence": "MEDIUM"
     },
     {
       "ticker": "EWSP.AS",
       "name": "iShares S&P 500 Equal Weight UCITS ETF USD (Acc)",
       "advice": "HOLD",
-      "score": 5.38,
+      "score": 5.73,
       "theme": "SP500-SECTOR",
       "confidence": "HIGH"
     },
@@ -83,9 +97,9 @@
       "ticker": "ASWC.DE",
       "name": "HANetf ICAV - Future of Defence UCITS ETF - Accumulating EUR",
       "advice": "HOLD",
-      "score": 5.0,
+      "score": 5.4,
       "theme": "DEFENCE",
-      "confidence": "HIGH"
+      "confidence": "MEDIUM"
     },
     {
       "ticker": "BNKE.PA",
@@ -117,7 +131,7 @@
       "advice": "HOLD",
       "score": 5.0,
       "theme": "OTHER/BROAD",
-      "confidence": "HIGH"
+      "confidence": "MEDIUM"
     },
     {
       "ticker": "DFEN.DE",
@@ -173,7 +187,7 @@
       "advice": "HOLD",
       "score": 5.0,
       "theme": "OTHER/BROAD",
-      "confidence": "HIGH"
+      "confidence": "MEDIUM"
     }
   ],
   "regime_note": "Market context only (log-only audit). No signal use."
