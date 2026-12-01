@@ -9,7 +9,7 @@
       "pnl_pct": 70.24,
       "status": "Core",
       "buy_date": "2026-04-21",
-      "days_held": 223,
+      "days_held": 224,
       "ann_pct": null
     },
     {
@@ -18,7 +18,7 @@
       "pnl_pct": 16.88,
       "status": "Core",
       "buy_date": "2026-09-11",
-      "days_held": 80,
+      "days_held": 81,
       "ann_pct": null
     },
     {
@@ -27,7 +27,7 @@
       "pnl_pct": -4.48,
       "status": "Core",
       "buy_date": "2026-08-17",
-      "days_held": 105,
+      "days_held": 106,
       "ann_pct": null
     },
     {
@@ -36,7 +36,7 @@
       "pnl_pct": 1.39,
       "status": "Satellite",
       "buy_date": "2026-08-21",
-      "days_held": 101,
+      "days_held": 102,
       "ann_pct": null
     },
     {
@@ -45,7 +45,7 @@
       "pnl_pct": -4.81,
       "status": "Satellite",
       "buy_date": "2026-08-07",
-      "days_held": 115,
+      "days_held": 116,
       "ann_pct": null
     }
   ],
@@ -56,7 +56,7 @@
       "pnl_pct": 28.34,
       "status": "Core",
       "buy_date": "2026-07-13",
-      "days_held": 140,
+      "days_held": 141,
       "ann_pct": null
     },
     {
@@ -65,7 +65,7 @@
       "pnl_pct": 12.07,
       "status": "Core",
       "buy_date": "2026-03-10",
-      "days_held": 265,
+      "days_held": 266,
       "ann_pct": null
     }
   ],
@@ -83,15 +83,15 @@
     "pct": 17.54,
     "n_exits": 2,
     "since": "2026-04-21",
-    "days": 223,
-    "period": "7.3 mo",
+    "days": 224,
+    "period": "7.4 mo",
     "ann_pct": null
   },
   "allin_stk": {
     "pct": 11.25,
     "n_exits": 10,
     "since": "2026-03-10",
-    "days": 265,
+    "days": 266,
     "period": "8.7 mo",
     "ann_pct": null
   }
