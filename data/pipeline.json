@@ -1,7 +1,7 @@
 {
   "updated": "2026-12-02",
   "stock_summary": "🟢 0 BUY | 🌀 0 ACCUMULATE | 🟡 9 HOLD | 🔶 0 TRIM | 🔴 0 SELL | 🏆 Top: DTE.DE (6.6), COHR (5.3), DXCM (5.0)",
-  "etf_summary": "🟢 0 BUY | 🌀 0 ACCUMULATE | 🟡 15 HOLD | 🔶 0 TRIM | 🔴 0 SELL | 🏆 Top: XDWH.DE (6.7), USPY.DE (6.5), ASWC.DE (6.2) | 🤖 LLM 17/30 mislukt (2.75% gewicht neutraal)",
+  "etf_summary": "🟢 0 BUY | 🌀 0 ACCUMULATE | 🟡 15 HOLD | 🔶 0 TRIM | 🔴 0 SELL | 🏆 Top: XDWH.DE (6.8), USPY.DE (6.7), ASWC.DE (6.2) | 🤖 LLM 16/30 mislukt (2.59% gewicht neutraal)",
   "stock_distribution": {
     "BUY": 0,
     "ACCUMULATE": 0,
@@ -87,7 +87,7 @@
       "ticker": "XDWH.DE",
       "name": "Xtrackers Europe Health Care Acc",
       "advice": "HOLD",
-      "score": 6.71,
+      "score": 6.79,
       "theme": "HEALTH",
       "confidence": "MEDIUM"
     },
@@ -95,7 +95,7 @@
       "ticker": "USPY.DE",
       "name": "L&G Cybersecurity Acc",
       "advice": "HOLD",
-      "score": 6.55,
+      "score": 6.67,
       "theme": "TECH-THEMATIC",
       "confidence": "MEDIUM"
     },
@@ -103,7 +103,7 @@
       "ticker": "ASWC.DE",
       "name": "HANetf ICAV - Future of Defence UCITS ETF - Accumulating EUR",
       "advice": "HOLD",
-      "score": 6.23,
+      "score": 6.18,
       "theme": "DEFENCE",
       "confidence": "MEDIUM"
     },
@@ -111,7 +111,7 @@
       "ticker": "EWSP.AS",
       "name": "iShares S&P 500 Equal Weight UCITS ETF USD (Acc)",
       "advice": "HOLD",
-      "score": 5.53,
+      "score": 5.67,
       "theme": "SP500-SECTOR",
       "confidence": "HIGH"
     },
@@ -119,7 +119,7 @@
       "ticker": "IMIE.PA",
       "name": "State Street SPDR MSCI ACWI IMI UCITS ETF",
       "advice": "HOLD",
-      "score": 5.06,
+      "score": 5.57,
       "theme": "OTHER/BROAD",
       "confidence": "MEDIUM"
     },
@@ -127,7 +127,7 @@
       "ticker": "CSJP.MI",
       "name": "iShares VII PLC - iShares MSCI Japan ETF USD Acc",
       "advice": "HOLD",
-      "score": 5.01,
+      "score": 5.37,
       "theme": "OTHER/BROAD",
       "confidence": "MEDIUM"
     },
@@ -169,7 +169,7 @@
       "advice": "HOLD",
       "score": 5.0,
       "theme": "COMMODITY",
-      "confidence": "MEDIUM"
+      "confidence": "HIGH"
     },
     {
       "ticker": "LYTR.DE",
