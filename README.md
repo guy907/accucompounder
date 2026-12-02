@@ -4,10 +4,10 @@ EN showcase, privacy-safe (% + tickers only), 100% free on GitHub Pages.
 
 ## Wat is gebouwd
 - `index.html` — hero + KPI + benchmark-chart (Portfolio vs URTH/SPY rebased 100) + allocatie donut
-- `portfolio.html` — 6 ETFs + 3 stocks uit live JSON, in %
-- `pipeline.html` — 2 consolidated advisors (Stock 11 HOLD + ETF 73: 5 BUY / 22 ACCUMULATE)
+- `portfolio.html` — live ETFs + stocks uit live JSON, in %
+- `pipeline.html` — 2 consolidated advisors (Stock + ETF), gesorteerd op score
 - `trades.html` + `trades.xml` — SELL/HOLD log + RSS-feed
-- `methodology.html` — UCITS-accumulerend + honest reporting + disclaimer
+- `methodology.html` — accumulerende UCITS-ETF's, defensieve dividendbetalers + honest reporting + disclaimer
 - `tearsheet.html` + `tearsheet-2026-09.pdf` — monthly 1-page PDF (maand-archief `tearsheet-YYYY-MM.pdf`)
 - `data/*.json` — holdings/pipeline/trades via `export_site_json.py`, benchmark via `fetch_benchmark.py` (alleen %)
 - `404.html` — branded not-found met nav + links (Pages pikt automatisch op)

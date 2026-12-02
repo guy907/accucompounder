@@ -1,7 +1,7 @@
 {
-  "updated": "01-12-2026 19:30",
+  "updated": "02-12-2026 12:10",
   "etf_pnl_pct": 18.21,
-  "stock_pnl_pct": 22.3,
+  "stock_pnl_pct": 17.24,
   "etfs": [
     {
       "ticker": "USPY.DE",
@@ -9,7 +9,7 @@
       "pnl_pct": 69.25,
       "status": "Core",
       "buy_date": "2026-04-21",
-      "days_held": 224,
+      "days_held": 225,
       "ann_pct": null
     },
     {
@@ -18,7 +18,7 @@
       "pnl_pct": 17.32,
       "status": "Core",
       "buy_date": "2026-09-11",
-      "days_held": 81,
+      "days_held": 82,
       "ann_pct": null
     },
     {
@@ -27,7 +27,7 @@
       "pnl_pct": -4.35,
       "status": "Core",
       "buy_date": "2026-08-17",
-      "days_held": 106,
+      "days_held": 107,
       "ann_pct": null
     },
     {
@@ -36,7 +36,7 @@
       "pnl_pct": 2.85,
       "status": "Satellite",
       "buy_date": "2026-08-21",
-      "days_held": 102,
+      "days_held": 103,
       "ann_pct": null
     },
     {
@@ -45,27 +45,36 @@
       "pnl_pct": -3.92,
       "status": "Satellite",
       "buy_date": "2026-08-07",
-      "days_held": 116,
+      "days_held": 117,
       "ann_pct": null
     }
   ],
   "stocks": [
     {
       "ticker": "HALO",
-      "weight_pct": 69.49,
-      "pnl_pct": 26.16,
+      "weight_pct": 55.45,
+      "pnl_pct": 26.88,
       "status": "Core",
       "buy_date": "2026-07-13",
-      "days_held": 141,
+      "days_held": 142,
       "ann_pct": null
     },
     {
       "ticker": "SMFG",
-      "weight_pct": 30.51,
-      "pnl_pct": 14.33,
+      "weight_pct": 24.13,
+      "pnl_pct": 14.0,
       "status": "Core",
       "buy_date": "2026-03-10",
-      "days_held": 266,
+      "days_held": 267,
+      "ann_pct": null
+    },
+    {
+      "ticker": "DTE.DE",
+      "weight_pct": 20.42,
+      "pnl_pct": -0.03,
+      "status": "Core",
+      "buy_date": "2026-12-02",
+      "days_held": null,
       "ann_pct": null
     }
   ],
@@ -83,16 +92,16 @@
     "pct": 17.76,
     "n_exits": 2,
     "since": "2026-04-21",
-    "days": 224,
+    "days": 225,
     "period": "7.4 mo",
     "ann_pct": null
   },
   "allin_stk": {
-    "pct": 11.09,
+    "pct": 10.42,
     "n_exits": 10,
     "since": "2026-03-10",
-    "days": 266,
-    "period": "8.7 mo",
+    "days": 267,
+    "period": "8.8 mo",
     "ann_pct": null
   }
 }

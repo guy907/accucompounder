@@ -1,6 +1,12 @@
 {
-  "updated": "2026-12-01",
+  "updated": "2026-12-02",
   "trades": [
+    {
+      "date": "2026-12-02 12:09",
+      "ticker": "DTE.DE",
+      "side": "BUY",
+      "note": "Conviction buy. See Methodology."
+    },
     {
       "date": "2026-11-04 11:59",
       "ticker": "QDVF.DE",

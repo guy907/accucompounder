@@ -1,11 +1,11 @@
 {
-  "updated": "2026-12-01",
-  "stock_summary": "🟢 0 BUY | 🌀 0 ACCUMULATE | 🟡 7 HOLD | 🔶 0 TRIM | 🔴 0 SELL | 🏆 Top: ZETA (5.7), HALO (5.3), URBN (4.8)",
-  "etf_summary": "🟢 0 BUY | 🌀 0 ACCUMULATE | 🟡 15 HOLD | 🔶 0 TRIM | 🔴 0 SELL | 🏆 Top: XDWH.DE (6.6), USPY.DE (6.5), EWSP.AS (5.7) | 🤖 LLM 17/30 mislukt (2.75% gewicht neutraal)",
+  "updated": "2026-12-02",
+  "stock_summary": "🟢 0 BUY | 🌀 0 ACCUMULATE | 🟡 9 HOLD | 🔶 0 TRIM | 🔴 0 SELL | 🏆 Top: DTE.DE (6.6), COHR (5.3), DXCM (5.0)",
+  "etf_summary": "🟢 0 BUY | 🌀 0 ACCUMULATE | 🟡 15 HOLD | 🔶 0 TRIM | 🔴 0 SELL | 🏆 Top: XDWH.DE (6.7), USPY.DE (6.5), ASWC.DE (6.2) | 🤖 LLM 17/30 mislukt (2.75% gewicht neutraal)",
   "stock_distribution": {
     "BUY": 0,
     "ACCUMULATE": 0,
-    "HOLD": 7,
+    "HOLD": 9,
     "TRIM": 0,
     "SELL": 0,
     "CONFLICT": 0
@@ -19,52 +19,66 @@
   },
   "stocks_watch": [
     {
-      "ticker": "ZETA",
-      "name": "Zeta Global Holdings Corp.",
+      "ticker": "DTE.DE",
+      "name": "",
       "advice": "HOLD",
-      "score": 5.73,
+      "score": 6.63,
+      "confidence": "HIGH"
+    },
+    {
+      "ticker": "COHR",
+      "name": "Coherent Corp.",
+      "advice": "HOLD",
+      "score": 5.32,
       "confidence": "MEDIUM"
+    },
+    {
+      "ticker": "DXCM",
+      "name": "DexCom, Inc.",
+      "advice": "HOLD",
+      "score": 4.98,
+      "confidence": "HIGH"
     },
     {
       "ticker": "HALO",
       "name": "",
       "advice": "HOLD",
-      "score": 5.26,
-      "confidence": "MEDIUM"
-    },
-    {
-      "ticker": "URBN",
-      "name": "Urban Outfitters, Inc.",
-      "advice": "HOLD",
       "score": 4.82,
       "confidence": "MEDIUM"
     },
     {
-      "ticker": "VRTX",
-      "name": "Vertex Pharmaceuticals Incorpor",
+      "ticker": "GME",
+      "name": "GameStop Corporation",
       "advice": "HOLD",
-      "score": 4.61,
+      "score": 4.77,
       "confidence": "HIGH"
+    },
+    {
+      "ticker": "TOST",
+      "name": "Toast, Inc.",
+      "advice": "HOLD",
+      "score": 4.57,
+      "confidence": "MEDIUM"
+    },
+    {
+      "ticker": "ZETA",
+      "name": "Zeta Global Holdings Corp.",
+      "advice": "HOLD",
+      "score": 4.49,
+      "confidence": "MEDIUM"
     },
     {
       "ticker": "LLYVK",
       "name": "Liberty Live Holdings, Inc. - S",
       "advice": "HOLD",
-      "score": 4.6,
-      "confidence": "MEDIUM"
-    },
-    {
-      "ticker": "MGNI",
-      "name": "Magnite, Inc.",
-      "advice": "HOLD",
-      "score": 4.43,
+      "score": 4.44,
       "confidence": "MEDIUM"
     },
     {
       "ticker": "SMFG",
       "name": "",
       "advice": "HOLD",
-      "score": 3.46,
+      "score": 3.69,
       "confidence": "MEDIUM"
     }
   ],
@@ -73,7 +87,7 @@
       "ticker": "XDWH.DE",
       "name": "Xtrackers Europe Health Care Acc",
       "advice": "HOLD",
-      "score": 6.62,
+      "score": 6.71,
       "theme": "HEALTH",
       "confidence": "MEDIUM"
     },
@@ -81,24 +95,40 @@
       "ticker": "USPY.DE",
       "name": "L&G Cybersecurity Acc",
       "advice": "HOLD",
-      "score": 6.46,
+      "score": 6.55,
       "theme": "TECH-THEMATIC",
+      "confidence": "MEDIUM"
+    },
+    {
+      "ticker": "ASWC.DE",
+      "name": "HANetf ICAV - Future of Defence UCITS ETF - Accumulating EUR",
+      "advice": "HOLD",
+      "score": 6.23,
+      "theme": "DEFENCE",
       "confidence": "MEDIUM"
     },
     {
       "ticker": "EWSP.AS",
       "name": "iShares S&P 500 Equal Weight UCITS ETF USD (Acc)",
       "advice": "HOLD",
-      "score": 5.73,
+      "score": 5.53,
       "theme": "SP500-SECTOR",
       "confidence": "HIGH"
     },
     {
-      "ticker": "ASWC.DE",
-      "name": "HANetf ICAV - Future of Defence UCITS ETF - Accumulating EUR",
+      "ticker": "IMIE.PA",
+      "name": "State Street SPDR MSCI ACWI IMI UCITS ETF",
       "advice": "HOLD",
-      "score": 5.4,
-      "theme": "DEFENCE",
+      "score": 5.06,
+      "theme": "OTHER/BROAD",
+      "confidence": "MEDIUM"
+    },
+    {
+      "ticker": "CSJP.MI",
+      "name": "iShares VII PLC - iShares MSCI Japan ETF USD Acc",
+      "advice": "HOLD",
+      "score": 5.01,
+      "theme": "OTHER/BROAD",
       "confidence": "MEDIUM"
     },
     {
@@ -126,14 +156,6 @@
       "confidence": "HIGH"
     },
     {
-      "ticker": "CSJP.MI",
-      "name": "iShares VII PLC - iShares MSCI Japan ETF USD Acc",
-      "advice": "HOLD",
-      "score": 5.0,
-      "theme": "OTHER/BROAD",
-      "confidence": "MEDIUM"
-    },
-    {
       "ticker": "DFEN.DE",
       "name": "VanEck Defense Acc",
       "advice": "HOLD",
@@ -150,20 +172,12 @@
       "confidence": "MEDIUM"
     },
     {
-      "ticker": "IMIE.PA",
-      "name": "State Street SPDR MSCI ACWI IMI UCITS ETF",
-      "advice": "HOLD",
-      "score": 5.0,
-      "theme": "OTHER/BROAD",
-      "confidence": "HIGH"
-    },
-    {
       "ticker": "LYTR.DE",
       "name": "Lyxor Commodities Refinitiv/CoreCommodity CRB TR UCITS ETF -",
       "advice": "HOLD",
       "score": 5.0,
       "theme": "COMMODITY",
-      "confidence": "MEDIUM"
+      "confidence": "HIGH"
     },
     {
       "ticker": "QDVE.DE",
