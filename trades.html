@@ -5,21 +5,21 @@
 <link rel="canonical" href="https://guy907.github.io/accucompounder/trades.html">
 <meta property="og:url" content="https://guy907.github.io/accucompounder/trades.html">
 <meta property="og:site_name" content="AccuCompounder Research">
-<meta property="og:title" content="Every buy and sell, published same-day — AccuCompounder Research">
+<meta property="og:title" content="Every buy and sell, published same-day | AccuCompounder Research">
 <meta property="og:description" content="Complete buy and sell log, disclosed the same day with a reason per trade. Winners and losers both stay visible. RSS feed available. Educational only.">
 <meta property="og:image" content="https://guy907.github.io/accucompounder/assets/og-image.png">
 <meta name="twitter:card" content="summary_large_image">
-<title>Trades — Buy / Sell log</title><meta name="description" content="Every buy and sell disclosed same-day with reason. RSS available."><link rel="stylesheet" href="assets/style.css"></head><body>
+<title>Trades: Buy / Sell log</title><meta name="description" content="Every buy and sell disclosed same-day with reason. RSS available."><link rel="stylesheet" href="assets/style.css"></head><body>
 <header><nav class="nav"><span class="brand">AccuCompounder <small>Research</small></span>
 <a href="index.html">Home</a><a href="portfolio.html">Portfolio</a><a href="pipeline.html">Pipeline</a><a href="trades.html" class="active">Trades</a><a href="methodology.html">Methodology</a><a href="tearsheet.html">Tearsheet</a></nav></header>
-<main><h1>Trades — every buy & sell disclosed</h1>
-<p>Only real transactions — no hold-snapshots (holdings live on <a href="portfolio.html">Portfolio</a>). Same-day publication. Legend: stock exits = thesis review / risk trim (see <a href="methodology.html">Methodology</a>), ETF exits = rebalance. Follow automatically via <a href="trades.xml">RSS</a>: paste that link in any feed reader (Feedly, Inoreader, Thunderbird) and you get each new trade without a newsletter.</p>
+<main><h1>Trades: every buy & sell disclosed</h1>
+<p>Only real transactions, no hold-snapshots (holdings live on <a href="portfolio.html">Portfolio</a>). Same-day publication. Legend: stock exits = thesis review / risk trim (see <a href="methodology.html">Methodology</a>), ETF exits = rebalance. Follow automatically via <a href="trades.xml">RSS</a>: paste that link in any feed reader (Feedly, Inoreader, Thunderbird) and you get each new trade without a newsletter.</p>
 <noscript><p class="noscript">The trade log below is built from live JSON and needs JavaScript. The same trades without it: <a href="trades.xml">RSS feed</a> (works in any feed reader) or the raw file at <a href="data/trades.json">data/trades.json</a>.</p></noscript>
-<div class="timeline" id="tl"></div></main><footer>© AccuCompounder Research — Educational showcase only. Not financial advice. Past performance ≠ future results. | <a href="trades.xml">RSS Trades</a> | <a href="tearsheet.html">Tearsheet</a></footer>
+<div class="timeline" id="tl"></div></main><footer>© AccuCompounder Research. Educational showcase only. Not financial advice. Past performance ≠ future results. | <a href="trades.xml">RSS Trades</a> | <a href="tearsheet.html">Tearsheet</a></footer>
 <script>
 fetch('data/trades.json').then(r=>r.json()).then(d=>{
-  document.getElementById('tl').innerHTML=d.trades.map(t=>`<div><b>${String(t.date).slice(0,10)}</b> — <b>${t.side}</b> ${t.ticker}${t.pnl_pct!=null?` <span class="${t.pnl_pct>=0?'pos':'neg'}">${t.pnl_pct}%</span>`:''}${t.note?`<br><small style="color:#5B6B7C">${t.note}</small>`:''}</div>`).join('');
+  document.getElementById('tl').innerHTML=d.trades.map(t=>`<div><b>${String(t.date).slice(0,10)}</b> · <b>${t.side}</b> ${t.ticker}${t.pnl_pct!=null?` <span class="${t.pnl_pct>=0?'pos':'neg'}">${t.pnl_pct}%</span>`:''}${t.note?`<br><small style="color:#5B6B7C">${t.note}</small>`:''}</div>`).join('');
 }).catch(()=>{
- document.getElementById('tl').innerHTML='<p class="datafail" style="border-radius:8px">Trade log could not be loaded — <code>data/trades.json</code> did not respond, so <b>no trades are listed here, not because none were made</b>. Every trade is still in the <a href="trades.xml">RSS feed</a> and in the raw file at <a href="data/trades.json">data/trades.json</a>.</p>';
+ document.getElementById('tl').innerHTML='<p class="datafail" style="border-radius:8px">Trade log could not be loaded: <code>data/trades.json</code> did not respond, so <b>no trades are listed here, not because none were made</b>. Every trade is still in the <a href="trades.xml">RSS feed</a> and in the raw file at <a href="data/trades.json">data/trades.json</a>.</p>';
 });
 </script><script data-goatcounter="https://fred1964.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script></body></html>

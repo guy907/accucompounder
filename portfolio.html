@@ -5,23 +5,23 @@
 <link rel="canonical" href="https://guy907.github.io/accucompounder/portfolio.html">
 <meta property="og:url" content="https://guy907.github.io/accucompounder/portfolio.html">
 <meta property="og:site_name" content="AccuCompounder Research">
-<meta property="og:title" content="Live portfolio in weights % — AccuCompounder Research">
+<meta property="og:title" content="Live portfolio in weights % | AccuCompounder Research">
 <meta property="og:description" content="Live holdings of accumulating EU UCITS ETFs, US/EU compounders and defensive dividend payers, shown in weights % with honest P&L. Every realized exit stays visible. Educational only.">
 <meta property="og:image" content="https://guy907.github.io/accucompounder/assets/og-image.png">
 <meta name="twitter:card" content="summary_large_image">
-<title>Portfolio — AccuCompounder Research</title><meta name="description" content="Live holdings in weights %: accumulating EU UCITS ETFs, US/EU compounders and defensive dividend payers. No euros, honest P&L."><link rel="stylesheet" href="assets/style.css"></head><body>
+<title>Portfolio | AccuCompounder Research</title><meta name="description" content="Live holdings in weights %: accumulating EU UCITS ETFs, US/EU compounders and defensive dividend payers. No euros, honest P&L."><link rel="stylesheet" href="assets/style.css"></head><body>
 <header><nav class="nav"><span class="brand">AccuCompounder <small>Research</small></span>
 <a href="index.html">Home</a><a href="portfolio.html" class="active">Portfolio</a><a href="pipeline.html">Pipeline</a><a href="trades.html">Trades</a><a href="methodology.html">Methodology</a><a href="tearsheet.html">Tearsheet</a></nav></header>
-<main><h1>Portfolio — weights in %</h1>
+<main><h1>Portfolio: weights in %</h1>
 <div class="kpis"><div class="kpi"><b id="etf-pnl">–</b><br><span>ETF all-in (live + exits)</span><br><small id="etf-pnl-t" style="color:#5B6B7C;font-weight:400">–</small></div>
 <div class="kpi"><b id="stk-pnl">–</b><br><span>Stock all-in (live + exits)</span><br><small id="stk-pnl-t" style="color:#5B6B7C;font-weight:400">–</small></div>
 <div class="kpi"><b id="n-hold">–</b><br><span>Tickers (live + exits)</span></div></div>
-<p>UCITS accumulating ETFs + US/EU compounders, plus defensive dividend payers during a correction. Core = sleeve weight ≥15%, Satellite below — full rule in <a href="methodology.html">Methodology</a>.</p>
+<p>UCITS accumulating ETFs + US/EU compounders, plus defensive dividend payers during a correction. Core = sleeve weight ≥15%, Satellite below; full rule in <a href="methodology.html">Methodology</a>.</p>
 <noscript><p class="noscript">The tables below are built from live JSON and need JavaScript. Without it, read the raw data at <a href="data/holdings.json">data/holdings.json</a> or the monthly <a href="tearsheet.html">tearsheet PDF</a>.</p></noscript>
 <p id="realized" style="color:#5B6B7C"></p>
 <h2>ETFs</h2><table id="etf"><tr><th>Ticker</th><th>Weight %</th><th>P&L %</th><th>Status</th></tr></table>
 <h2>Stocks</h2><table id="stk"><tr><th>Ticker</th><th>Weight %</th><th>P&L %</th><th>Status</th></tr></table>
-</main><footer>© AccuCompounder Research — Educational showcase only. Not financial advice. Past performance ≠ future results. | <a href="trades.xml">RSS Trades</a> | <a href="tearsheet.html">Tearsheet</a></footer>
+</main><footer>© AccuCompounder Research. Educational showcase only. Not financial advice. Past performance ≠ future results. | <a href="trades.xml">RSS Trades</a> | <a href="tearsheet.html">Tearsheet</a></footer>
 <script>
 fetch('data/holdings.json').then(r=>r.json()).then(d=>{
  const row=x=>{let s=`<span class="badge ${x.status==='Core'?'core':'sat'}">${x.status}</span>`;
@@ -30,12 +30,12 @@ fetch('data/holdings.json').then(r=>r.json()).then(d=>{
   return `<tr><td><b>${x.ticker}</b></td><td>${x.weight_pct}%</td><td class="${x.pnl_pct>=0?'pos':'neg'}">${x.pnl_pct}%</td><td>${s}</td></tr>`;};
  document.getElementById('etf').innerHTML+=''+d.etfs.map(row).join('');
  document.getElementById('stk').innerHTML+=''+d.stocks.map(row).join('');
- const tot=(label,v)=>`<tr style="background:#EEF3F7;font-weight:700"><td>Live ${label}</td><td>100%</td><td class="${v>=0?'pos':'neg'}">${v}%</td><td>—</td></tr>`;
+ const tot=(label,v)=>`<tr style="background:#EEF3F7;font-weight:700"><td>Live ${label}</td><td>100%</td><td class="${v>=0?'pos':'neg'}">${v}%</td><td>n/a</td></tr>`;
  document.getElementById('etf').innerHTML+=tot('total ETFs',d.etf_pnl_pct);
  document.getElementById('stk').innerHTML+=tot('total stocks',d.stock_pnl_pct);
  const r=(s,n)=>`${s.avg_pct}% (${s.wins}/${s.n} wins)`;
   const pl=(n)=>n==1?'1 exit':n+' exits';
-  document.getElementById('realized').textContent=`All-in per deployed euro (live + exits): ETFs ${d.allin_etf.pct}% (${pl(d.allin_etf.n_exits)}) · stocks ${d.allin_stk.pct}% (${pl(d.allin_stk.n_exits)}). Live alone: ETFs ${d.etf_pnl_pct}%, stocks ${d.stock_pnl_pct}%. Realized exits avg: ETFs ${r(d.realized_etf)} · stocks ${r(d.realized_stk)} — details on the Trades page.`;
+  document.getElementById('realized').textContent=`All-in per deployed euro (live + exits): ETFs ${d.allin_etf.pct}% (${pl(d.allin_etf.n_exits)}) · stocks ${d.allin_stk.pct}% (${pl(d.allin_stk.n_exits)}). Live alone: ETFs ${d.etf_pnl_pct}%, stocks ${d.stock_pnl_pct}%. Realized exits avg: ETFs ${r(d.realized_etf)} · stocks ${r(d.realized_stk)}. Details on the Trades page.`;
   const fmt=v=>`<span class="${v>=0?'pos':'neg'}">${v}%</span>`;
    document.getElementById('etf-pnl').innerHTML=fmt(d.allin_etf.pct);
    document.getElementById('stk-pnl').innerHTML=fmt(d.allin_stk.pct);
@@ -47,7 +47,7 @@ fetch('data/holdings.json').then(r=>r.json()).then(d=>{
    document.getElementById('stk-pnl-t').textContent=spanLabel(d.allin_stk);
   document.getElementById('n-hold').textContent=d.etfs.length+d.stocks.length+d.allin_etf.n_exits+d.allin_stk.n_exits;
  }).catch(()=>{
-  document.getElementById('realized').innerHTML='<span class="datafail" style="display:inline-block">Holdings could not be loaded — <code>data/holdings.json</code> did not respond, so the tables below are <b>empty, not zero</b>. The raw data is still readable at <a href="data/holdings.json">data/holdings.json</a>, and every position appears in the <a href="trades.xml">RSS feed</a>.</span>';
-  document.querySelectorAll('table').forEach(t=>{if(t.rows.length===1)t.insertAdjacentHTML('beforeend','<tr><td colspan="4" style="color:#5B6B7C">Not loaded — not an empty portfolio.</td></tr>')});
+  document.getElementById('realized').innerHTML='<span class="datafail" style="display:inline-block">Holdings could not be loaded: <code>data/holdings.json</code> did not respond, so the tables below are <b>empty, not zero</b>. The raw data is still readable at <a href="data/holdings.json">data/holdings.json</a>, and every position appears in the <a href="trades.xml">RSS feed</a>.</span>';
+  document.querySelectorAll('table').forEach(t=>{if(t.rows.length===1)t.insertAdjacentHTML('beforeend','<tr><td colspan="4" style="color:#5B6B7C">Not loaded. Not an empty portfolio.</td></tr>')});
  });
 </script><script data-goatcounter="https://fred1964.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script></body></html>
