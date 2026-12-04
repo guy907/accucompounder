@@ -1,7 +1,7 @@
 {
-  "updated": "2026-12-03",
-  "stock_summary": "🟢 0 BUY | 🌀 0 ACCUMULATE | 🟡 10 HOLD | 🔶 0 TRIM | 🔴 0 SELL | 🏆 Top: DTE.DE (7.1), TOST (5.6), BOX (5.5)",
-  "etf_summary": "🟢 0 BUY | 🌀 0 ACCUMULATE | 🟡 27 HOLD | 🔶 0 TRIM | 🔴 0 SELL | 🏆 Top: USPY.DE (7.0), QDVG.DE (6.9), QDVQ.DE (6.9) | 📅 koers: 1/27 op koers >2d | 🤖 LLM 42/54 mislukt (3.78% gewicht neutraal)",
+  "updated": "2026-12-04",
+  "stock_summary": "🟢 0 BUY | 🌀 0 ACCUMULATE | 🟡 10 HOLD | 🔶 0 TRIM | 🔴 0 SELL | 🏆 Top: DTE.DE (7.3), AD.AS (7.2), AMZN (6.7)",
+  "etf_summary": "🟢 0 BUY | 🌀 0 ACCUMULATE | 🟡 25 HOLD | 🔶 1 TRIM | 🔴 0 SELL | 🏆 Top: QDVQ.DE (7.6), IS3Q.DE (7.5), XDWC.DE (7.1) | 🤖 LLM 38/52 mislukt (3.55% gewicht neutraal)",
   "stock_distribution": {
     "BUY": 0,
     "ACCUMULATE": 0,
@@ -13,8 +13,8 @@
   "etf_distribution": {
     "BUY": 0,
     "ACCUMULATE": 0,
-    "HOLD": 27,
-    "TRIM": 0,
+    "HOLD": 25,
+    "TRIM": 1,
     "SELL": 0
   },
   "stocks_watch": [
@@ -22,95 +22,79 @@
       "ticker": "DTE.DE",
       "name": "",
       "advice": "HOLD",
-      "score": 7.07,
+      "score": 7.26,
       "confidence": "HIGH"
     },
     {
-      "ticker": "TOST",
-      "name": "Toast, Inc.",
+      "ticker": "AD.AS",
+      "name": "",
       "advice": "HOLD",
-      "score": 5.64,
+      "score": 7.2,
       "confidence": "HIGH"
+    },
+    {
+      "ticker": "AMZN",
+      "name": "Amazon.com, Inc.",
+      "advice": "HOLD",
+      "score": 6.68,
+      "confidence": "HIGH"
+    },
+    {
+      "ticker": "BJRI",
+      "name": "BJ's Restaurants, Inc.",
+      "advice": "HOLD",
+      "score": 6.44,
+      "confidence": "MEDIUM"
     },
     {
       "ticker": "BOX",
       "name": "Box, Inc.",
       "advice": "HOLD",
-      "score": 5.54,
+      "score": 6.39,
       "confidence": "MEDIUM"
-    },
-    {
-      "ticker": "GME",
-      "name": "GameStop Corporation",
-      "advice": "HOLD",
-      "score": 5.4,
-      "confidence": "HIGH"
     },
     {
       "ticker": "COHR",
       "name": "Coherent Corp.",
       "advice": "HOLD",
-      "score": 5.38,
+      "score": 6.01,
       "confidence": "MEDIUM"
     },
     {
       "ticker": "HALO",
       "name": "",
       "advice": "HOLD",
-      "score": 5.12,
-      "confidence": "MEDIUM"
-    },
-    {
-      "ticker": "LLYVK",
-      "name": "Liberty Live Holdings, Inc. - S",
-      "advice": "HOLD",
-      "score": 5.11,
+      "score": 5.84,
       "confidence": "MEDIUM"
     },
     {
       "ticker": "ZETA",
       "name": "Zeta Global Holdings Corp.",
       "advice": "HOLD",
-      "score": 4.62,
+      "score": 5.67,
       "confidence": "MEDIUM"
     },
     {
-      "ticker": "AMRX",
-      "name": "Amneal Pharmaceuticals, Inc.",
+      "ticker": "LLYVK",
+      "name": "Liberty Live Holdings, Inc. - S",
       "advice": "HOLD",
-      "score": 3.87,
+      "score": 5.34,
       "confidence": "MEDIUM"
     },
     {
       "ticker": "SMFG",
       "name": "",
       "advice": "HOLD",
-      "score": 3.74,
+      "score": 5.0,
       "confidence": "MEDIUM"
     }
   ],
   "etf_queue": [
     {
-      "ticker": "USPY.DE",
-      "name": "L&G Cybersecurity Acc",
-      "advice": "HOLD",
-      "score": 6.97,
-      "theme": "TECH-THEMATIC",
-      "confidence": "MEDIUM"
-    },
-    {
-      "ticker": "QDVG.DE",
-      "name": "iShares S&P 500 Health Care Acc",
-      "advice": "HOLD",
-      "score": 6.89,
-      "theme": "HEALTH",
-      "confidence": "MEDIUM"
-    },
-    {
       "ticker": "QDVQ.DE",
       "name": "iShares S&P 500 Consumer Disc Acc",
       "advice": "HOLD",
-      "score": 6.86,
+      "score": 7.58,
       "theme": "SP500-SECTOR",
       "confidence": "MEDIUM"
     },
@@ -118,47 +102,95 @@
       "ticker": "IS3Q.DE",
       "name": "iShares Edge MSCI World Quality",
       "advice": "HOLD",
-      "score": 6.82,
+      "score": 7.46,
       "theme": "SMART-BETA",
+      "confidence": "HIGH"
+    },
+    {
+      "ticker": "XDWC.DE",
+      "name": "Xtrackers Europe Construction Acc",
+      "advice": "HOLD",
+      "score": 7.13,
+      "theme": "OTHER/BROAD",
+      "confidence": "MEDIUM"
+    },
+    {
+      "ticker": "XMEA.DE",
+      "name": "Xtrackers MSCI EM Europe, Middle East & Africa ESG Swap UCIT",
+      "advice": "HOLD",
+      "score": 7.08,
+      "theme": "OTHER/BROAD",
+      "confidence": "MEDIUM"
+    },
+    {
+      "ticker": "EWSP.AS",
+      "name": "iShares S&P 500 Equal Weight UCITS ETF USD (Acc)",
+      "advice": "HOLD",
+      "score": 7.04,
+      "theme": "SP500-SECTOR",
+      "confidence": "HIGH"
+    },
+    {
+      "ticker": "USPY.DE",
+      "name": "L&G Cybersecurity Acc",
+      "advice": "HOLD",
+      "score": 6.94,
+      "theme": "TECH-THEMATIC",
+      "confidence": "MEDIUM"
+    },
+    {
+      "ticker": "QDVK.DE",
+      "name": "iShares S&P 500 Energy Acc",
+      "advice": "HOLD",
+      "score": 6.91,
+      "theme": "ENERGY",
+      "confidence": "MEDIUM"
+    },
+    {
+      "ticker": "PAUE.DE",
+      "name": "Invesco MSCI Europe ESG Climate Paris Aligned UCITS EUR Acc",
+      "advice": "HOLD",
+      "score": 6.9,
+      "theme": "OTHER/BROAD",
+      "confidence": "MEDIUM"
+    },
+    {
+      "ticker": "XDW0.DE",
+      "name": "Xtrackers Europe Energy Acc",
+      "advice": "HOLD",
+      "score": 6.79,
+      "theme": "ENERGY",
+      "confidence": "MEDIUM"
+    },
+    {
+      "ticker": "TRET.DE",
+      "name": "VanEck Global Real Estate Acc",
+      "advice": "HOLD",
+      "score": 6.78,
+      "theme": "OTHER/BROAD",
+      "confidence": "HIGH"
+    },
+    {
+      "ticker": "QDVG.DE",
+      "name": "iShares S&P 500 Health Care Acc",
+      "advice": "HOLD",
+      "score": 6.49,
+      "theme": "HEALTH",
       "confidence": "MEDIUM"
     },
     {
       "ticker": "MVEW.AS",
       "name": "MVEW.AS",
       "advice": "HOLD",
-      "score": 6.77,
+      "score": 6.44,
       "theme": "OTHER/BROAD",
       "confidence": "MEDIUM"
     },
     {
-      "ticker": "QDVR.DE",
-      "name": "iShares S&P 500 Comm Services Acc",
+      "ticker": "IMIE.PA",
+      "name": "State Street SPDR MSCI ACWI IMI UCITS ETF",
       "advice": "HOLD",
-      "score": 6.77,
-      "theme": "SP500-SECTOR",
-      "confidence": "MEDIUM"
-    },
-    {
-      "ticker": "XDWH.DE",
-      "name": "Xtrackers Europe Health Care Acc",
-      "advice": "HOLD",
-      "score": 6.76,
-      "theme": "HEALTH",
-      "confidence": "HIGH"
-    },
-    {
-      "ticker": "QDVK.DE",
-      "name": "iShares S&P 500 Energy Acc",
-      "advice": "HOLD",
-      "score": 6.75,
-      "theme": "ENERGY",
-      "confidence": "MEDIUM"
-    },
-    {
-      "ticker": "JPGL.DE",
-      "name": "JPM Global Multi-Factor Equity",
-      "advice": "HOLD",
-      "score": 6.74,
+      "score": 6.39,
       "theme": "OTHER/BROAD",
       "confidence": "MEDIUM"
     },
@@ -166,73 +198,41 @@
       "ticker": "ASWC.DE",
       "name": "HANetf ICAV - Future of Defence UCITS ETF - Accumulating EUR",
       "advice": "HOLD",
-      "score": 6.55,
+      "score": 6.37,
       "theme": "DEFENCE",
-      "confidence": "MEDIUM"
-    },
-    {
-      "ticker": "IMIE.PA",
-      "name": "State Street SPDR MSCI ACWI IMI UCITS ETF",
-      "advice": "HOLD",
-      "score": 6.45,
-      "theme": "OTHER/BROAD",
       "confidence": "MEDIUM"
     },
     {
       "ticker": "HLT.PA",
       "name": "Multi Units Luxembourg - Amundi STOXX Europe 600 Healthcare ",
       "advice": "HOLD",
-      "score": 6.42,
+      "score": 6.3,
       "theme": "HEALTH",
       "confidence": "MEDIUM"
-    },
-    {
-      "ticker": "WH2E.DE",
-      "name": "Invesco S&P World Health Care ESG UCITS ETF Acc EUR",
-      "advice": "HOLD",
-      "score": 6.36,
-      "theme": "HEALTH",
-      "confidence": "HIGH"
-    },
-    {
-      "ticker": "PAUE.DE",
-      "name": "Invesco MSCI Europe ESG Climate Paris Aligned UCITS EUR Acc",
-      "advice": "HOLD",
-      "score": 6.35,
-      "theme": "OTHER/BROAD",
-      "confidence": "MEDIUM"
-    },
-    {
-      "ticker": "2B7B.DE",
-      "name": "iShares S&P 500 Materials Acc",
-      "advice": "HOLD",
-      "score": 6.24,
-      "theme": "INDUSTRY",
-      "confidence": "MEDIUM"
-    },
-    {
-      "ticker": "TRET.DE",
-      "name": "VanEck Global Real Estate Acc",
-      "advice": "HOLD",
-      "score": 6.24,
-      "theme": "OTHER/BROAD",
-      "confidence": "HIGH"
-    },
-    {
-      "ticker": "EWSP.AS",
-      "name": "iShares S&P 500 Equal Weight UCITS ETF USD (Acc)",
-      "advice": "HOLD",
-      "score": 6.2,
-      "theme": "SP500-SECTOR",
-      "confidence": "HIGH"
     },
     {
       "ticker": "CSJP.MI",
       "name": "iShares VII PLC - iShares MSCI Japan ETF USD Acc",
       "advice": "HOLD",
-      "score": 5.51,
+      "score": 5.96,
       "theme": "OTHER/BROAD",
       "confidence": "MEDIUM"
+    },
+    {
+      "ticker": "XDWH.DE",
+      "name": "Xtrackers Europe Health Care Acc",
+      "advice": "TRIM",
+      "score": 5.89,
+      "theme": "HEALTH",
+      "confidence": "HIGH"
+    },
+    {
+      "ticker": "DFEN.DE",
+      "name": "VanEck Defense Acc",
+      "advice": "HOLD",
+      "score": 5.28,
+      "theme": "OTHER/BROAD",
+      "confidence": "HIGH"
     },
     {
       "ticker": "BNKE.PA",
@@ -256,14 +256,6 @@
       "advice": "HOLD",
       "score": 5.0,
       "theme": "COMMODITY",
-      "confidence": "HIGH"
-    },
-    {
-      "ticker": "DFEN.DE",
-      "name": "VanEck Defense Acc",
-      "advice": "HOLD",
-      "score": 5.0,
-      "theme": "OTHER/BROAD",
       "confidence": "HIGH"
     },
     {
@@ -304,7 +296,7 @@
       "advice": "HOLD",
       "score": 5.0,
       "theme": "OTHER/BROAD",
-      "confidence": "MEDIUM"
+      "confidence": "HIGH"
     }
   ],
   "regime_note": "Market context only (log-only audit). No signal use."

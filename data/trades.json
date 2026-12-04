@@ -1,6 +1,12 @@
 {
-  "updated": "2026-12-03",
+  "updated": "2026-12-04",
   "trades": [
+    {
+      "date": "2026-12-04 11:53",
+      "ticker": "AD.AS",
+      "side": "BUY",
+      "note": "Conviction buy. See Methodology."
+    },
     {
       "date": "2026-12-02 12:09",
       "ticker": "DTE.DE",
