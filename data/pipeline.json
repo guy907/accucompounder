@@ -1,11 +1,11 @@
 {
-  "updated": "2026-12-04",
-  "stock_summary": "🟢 0 BUY | 🌀 0 ACCUMULATE | 🟡 10 HOLD | 🔶 0 TRIM | 🔴 0 SELL | 🏆 Top: DTE.DE (7.3), AD.AS (7.2), AMZN (6.7)",
-  "etf_summary": "🟢 0 BUY | 🌀 0 ACCUMULATE | 🟡 25 HOLD | 🔶 1 TRIM | 🔴 0 SELL | 🏆 Top: QDVQ.DE (7.6), IS3Q.DE (7.5), XDWC.DE (7.1) | 🤖 LLM 38/52 mislukt (3.55% gewicht neutraal)",
+  "updated": "2026-12-07",
+  "stock_summary": "🟢 0 BUY | 🌀 0 ACCUMULATE | 🟡 8 HOLD | 🔶 0 TRIM | 🔴 0 SELL | 🏆 Top: DTE.DE (7.4), AD.AS (7.1), BOX (6.4)",
+  "etf_summary": "🟢 0 BUY | 🌀 0 ACCUMULATE | 🟡 12 HOLD | 🔶 3 TRIM | 🔴 0 SELL | 🏆 Top: USPY.DE (6.6), ASWC.DE (6.3), IMIE.PA (6.1) | 📅 koers: 15/15 op koers >2d | 🤖 LLM 17/30 mislukt (2.75% gewicht neutraal)",
   "stock_distribution": {
     "BUY": 0,
     "ACCUMULATE": 0,
-    "HOLD": 10,
+    "HOLD": 8,
     "TRIM": 0,
     "SELL": 0,
     "CONFLICT": 0
@@ -13,8 +13,8 @@
   "etf_distribution": {
     "BUY": 0,
     "ACCUMULATE": 0,
-    "HOLD": 25,
-    "TRIM": 1,
+    "HOLD": 12,
+    "TRIM": 3,
     "SELL": 0
   },
   "stocks_watch": [
@@ -22,191 +22,89 @@
       "ticker": "DTE.DE",
       "name": "",
       "advice": "HOLD",
-      "score": 7.26,
+      "score": 7.42,
       "confidence": "HIGH"
     },
     {
       "ticker": "AD.AS",
       "name": "",
       "advice": "HOLD",
-      "score": 7.2,
+      "score": 7.1,
       "confidence": "HIGH"
-    },
-    {
-      "ticker": "AMZN",
-      "name": "Amazon.com, Inc.",
-      "advice": "HOLD",
-      "score": 6.68,
-      "confidence": "HIGH"
-    },
-    {
-      "ticker": "BJRI",
-      "name": "BJ's Restaurants, Inc.",
-      "advice": "HOLD",
-      "score": 6.44,
-      "confidence": "MEDIUM"
     },
     {
       "ticker": "BOX",
       "name": "Box, Inc.",
       "advice": "HOLD",
-      "score": 6.39,
+      "score": 6.37,
       "confidence": "MEDIUM"
     },
     {
       "ticker": "COHR",
       "name": "Coherent Corp.",
       "advice": "HOLD",
-      "score": 6.01,
+      "score": 5.97,
       "confidence": "MEDIUM"
     },
     {
       "ticker": "HALO",
       "name": "",
       "advice": "HOLD",
-      "score": 5.84,
+      "score": 5.89,
       "confidence": "MEDIUM"
     },
     {
       "ticker": "ZETA",
       "name": "Zeta Global Holdings Corp.",
       "advice": "HOLD",
-      "score": 5.67,
+      "score": 5.36,
       "confidence": "MEDIUM"
     },
     {
       "ticker": "LLYVK",
       "name": "Liberty Live Holdings, Inc. - S",
       "advice": "HOLD",
-      "score": 5.34,
+      "score": 4.71,
       "confidence": "MEDIUM"
     },
     {
       "ticker": "SMFG",
       "name": "",
       "advice": "HOLD",
-      "score": 5.0,
-      "confidence": "MEDIUM"
+      "score": 4.39,
+      "confidence": "HIGH"
     }
   ],
   "etf_queue": [
     {
-      "ticker": "QDVQ.DE",
-      "name": "iShares S&P 500 Consumer Disc Acc",
-      "advice": "HOLD",
-      "score": 7.58,
-      "theme": "SP500-SECTOR",
-      "confidence": "MEDIUM"
-    },
-    {
-      "ticker": "IS3Q.DE",
-      "name": "iShares Edge MSCI World Quality",
-      "advice": "HOLD",
-      "score": 7.46,
-      "theme": "SMART-BETA",
-      "confidence": "HIGH"
-    },
-    {
-      "ticker": "XDWC.DE",
-      "name": "Xtrackers Europe Construction Acc",
-      "advice": "HOLD",
-      "score": 7.13,
-      "theme": "OTHER/BROAD",
-      "confidence": "MEDIUM"
-    },
-    {
-      "ticker": "XMEA.DE",
-      "name": "Xtrackers MSCI EM Europe, Middle East & Africa ESG Swap UCIT",
-      "advice": "HOLD",
-      "score": 7.08,
-      "theme": "OTHER/BROAD",
-      "confidence": "MEDIUM"
-    },
-    {
-      "ticker": "EWSP.AS",
-      "name": "iShares S&P 500 Equal Weight UCITS ETF USD (Acc)",
-      "advice": "HOLD",
-      "score": 7.04,
-      "theme": "SP500-SECTOR",
-      "confidence": "HIGH"
-    },
-    {
       "ticker": "USPY.DE",
       "name": "L&G Cybersecurity Acc",
-      "advice": "HOLD",
-      "score": 6.94,
+      "advice": "TRIM",
+      "score": 6.59,
       "theme": "TECH-THEMATIC",
       "confidence": "MEDIUM"
     },
     {
-      "ticker": "QDVK.DE",
-      "name": "iShares S&P 500 Energy Acc",
-      "advice": "HOLD",
-      "score": 6.91,
-      "theme": "ENERGY",
-      "confidence": "MEDIUM"
-    },
-    {
-      "ticker": "PAUE.DE",
-      "name": "Invesco MSCI Europe ESG Climate Paris Aligned UCITS EUR Acc",
-      "advice": "HOLD",
-      "score": 6.9,
-      "theme": "OTHER/BROAD",
-      "confidence": "MEDIUM"
-    },
-    {
-      "ticker": "XDW0.DE",
-      "name": "Xtrackers Europe Energy Acc",
-      "advice": "HOLD",
-      "score": 6.79,
-      "theme": "ENERGY",
-      "confidence": "MEDIUM"
-    },
-    {
-      "ticker": "TRET.DE",
-      "name": "VanEck Global Real Estate Acc",
-      "advice": "HOLD",
-      "score": 6.78,
-      "theme": "OTHER/BROAD",
-      "confidence": "HIGH"
-    },
-    {
-      "ticker": "QDVG.DE",
-      "name": "iShares S&P 500 Health Care Acc",
-      "advice": "HOLD",
-      "score": 6.49,
-      "theme": "HEALTH",
-      "confidence": "MEDIUM"
-    },
-    {
-      "ticker": "MVEW.AS",
-      "name": "MVEW.AS",
-      "advice": "HOLD",
-      "score": 6.44,
-      "theme": "OTHER/BROAD",
+      "ticker": "ASWC.DE",
+      "name": "HANetf ICAV - Future of Defence UCITS ETF - Accumulating EUR",
+      "advice": "TRIM",
+      "score": 6.34,
+      "theme": "DEFENCE",
       "confidence": "MEDIUM"
     },
     {
       "ticker": "IMIE.PA",
       "name": "State Street SPDR MSCI ACWI IMI UCITS ETF",
       "advice": "HOLD",
-      "score": 6.39,
+      "score": 6.09,
       "theme": "OTHER/BROAD",
-      "confidence": "MEDIUM"
+      "confidence": "HIGH"
     },
     {
-      "ticker": "ASWC.DE",
-      "name": "HANetf ICAV - Future of Defence UCITS ETF - Accumulating EUR",
-      "advice": "HOLD",
-      "score": 6.37,
-      "theme": "DEFENCE",
-      "confidence": "MEDIUM"
-    },
-    {
-      "ticker": "HLT.PA",
-      "name": "Multi Units Luxembourg - Amundi STOXX Europe 600 Healthcare ",
-      "advice": "HOLD",
-      "score": 6.3,
+      "ticker": "XDWH.DE",
+      "name": "Xtrackers Europe Health Care Acc",
+      "advice": "TRIM",
+      "score": 5.9,
       "theme": "HEALTH",
       "confidence": "MEDIUM"
     },
@@ -214,16 +112,16 @@
       "ticker": "CSJP.MI",
       "name": "iShares VII PLC - iShares MSCI Japan ETF USD Acc",
       "advice": "HOLD",
-      "score": 5.96,
+      "score": 5.78,
       "theme": "OTHER/BROAD",
-      "confidence": "MEDIUM"
+      "confidence": "HIGH"
     },
     {
-      "ticker": "XDWH.DE",
-      "name": "Xtrackers Europe Health Care Acc",
-      "advice": "TRIM",
-      "score": 5.89,
-      "theme": "HEALTH",
+      "ticker": "EWSP.AS",
+      "name": "iShares S&P 500 Equal Weight UCITS ETF USD (Acc)",
+      "advice": "HOLD",
+      "score": 5.74,
+      "theme": "SP500-SECTOR",
       "confidence": "HIGH"
     },
     {
@@ -232,7 +130,7 @@
       "advice": "HOLD",
       "score": 5.28,
       "theme": "OTHER/BROAD",
-      "confidence": "HIGH"
+      "confidence": "MEDIUM"
     },
     {
       "ticker": "BNKE.PA",
@@ -296,7 +194,7 @@
       "advice": "HOLD",
       "score": 5.0,
       "theme": "OTHER/BROAD",
-      "confidence": "HIGH"
+      "confidence": "MEDIUM"
     }
   ],
   "regime_note": "Market context only (log-only audit). No signal use."
