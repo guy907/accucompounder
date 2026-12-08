@@ -1,7 +1,7 @@
 {
-  "updated": "2026-12-07",
-  "stock_summary": "🟢 0 BUY | 🌀 0 ACCUMULATE | 🟡 8 HOLD | 🔶 0 TRIM | 🔴 0 SELL | 🏆 Top: DTE.DE (7.4), AD.AS (7.1), BOX (6.4)",
-  "etf_summary": "🟢 0 BUY | 🌀 0 ACCUMULATE | 🟡 12 HOLD | 🔶 3 TRIM | 🔴 0 SELL | 🏆 Top: USPY.DE (6.6), ASWC.DE (6.3), IMIE.PA (6.1) | 📅 koers: 15/15 op koers >2d | 🤖 LLM 17/30 mislukt (2.75% gewicht neutraal)",
+  "updated": "2026-12-08",
+  "stock_summary": "🟢 0 BUY | 🌀 0 ACCUMULATE | 🟡 8 HOLD | 🔶 0 TRIM | 🔴 0 SELL | 🏆 Top: DTE.DE (5.8), BOX (5.7), HALO (5.5)",
+  "etf_summary": "🟢 0 BUY | 🌀 0 ACCUMULATE | 🟡 13 HOLD | 🔶 2 TRIM | 🔴 0 SELL | 🏆 Top: XDWH.DE (6.9), USPY.DE (6.5), ASWC.DE (6.4) | 📅 koers: 14/15 op koers >2d | 🤖 LLM 18/30 mislukt (2.91% gewicht neutraal)",
   "stock_distribution": {
     "BUY": 0,
     "ACCUMULATE": 0,
@@ -13,8 +13,8 @@
   "etf_distribution": {
     "BUY": 0,
     "ACCUMULATE": 0,
-    "HOLD": 12,
-    "TRIM": 3,
+    "HOLD": 13,
+    "TRIM": 2,
     "SELL": 0
   },
   "stocks_watch": [
@@ -22,113 +22,113 @@
       "ticker": "DTE.DE",
       "name": "",
       "advice": "HOLD",
-      "score": 7.42,
-      "confidence": "HIGH"
-    },
-    {
-      "ticker": "AD.AS",
-      "name": "",
-      "advice": "HOLD",
-      "score": 7.1,
+      "score": 5.8,
       "confidence": "HIGH"
     },
     {
       "ticker": "BOX",
       "name": "Box, Inc.",
       "advice": "HOLD",
-      "score": 6.37,
-      "confidence": "MEDIUM"
-    },
-    {
-      "ticker": "COHR",
-      "name": "Coherent Corp.",
-      "advice": "HOLD",
-      "score": 5.97,
+      "score": 5.72,
       "confidence": "MEDIUM"
     },
     {
       "ticker": "HALO",
       "name": "",
       "advice": "HOLD",
-      "score": 5.89,
+      "score": 5.45,
       "confidence": "MEDIUM"
+    },
+    {
+      "ticker": "COHR",
+      "name": "Coherent Corp.",
+      "advice": "HOLD",
+      "score": 5.39,
+      "confidence": "MEDIUM"
+    },
+    {
+      "ticker": "AD.AS",
+      "name": "",
+      "advice": "HOLD",
+      "score": 5.18,
+      "confidence": "HIGH"
+    },
+    {
+      "ticker": "SMFG",
+      "name": "",
+      "advice": "HOLD",
+      "score": 4.71,
+      "confidence": "HIGH"
     },
     {
       "ticker": "ZETA",
       "name": "Zeta Global Holdings Corp.",
       "advice": "HOLD",
-      "score": 5.36,
+      "score": 4.44,
       "confidence": "MEDIUM"
     },
     {
       "ticker": "LLYVK",
       "name": "Liberty Live Holdings, Inc. - S",
       "advice": "HOLD",
-      "score": 4.71,
+      "score": 4.19,
       "confidence": "MEDIUM"
-    },
-    {
-      "ticker": "SMFG",
-      "name": "",
-      "advice": "HOLD",
-      "score": 4.39,
-      "confidence": "HIGH"
     }
   ],
   "etf_queue": [
     {
+      "ticker": "XDWH.DE",
+      "name": "Xtrackers Europe Health Care Acc",
+      "advice": "HOLD",
+      "score": 6.87,
+      "theme": "HEALTH",
+      "confidence": "MEDIUM"
+    },
+    {
       "ticker": "USPY.DE",
       "name": "L&G Cybersecurity Acc",
       "advice": "TRIM",
-      "score": 6.59,
+      "score": 6.53,
       "theme": "TECH-THEMATIC",
-      "confidence": "MEDIUM"
+      "confidence": "HIGH"
     },
     {
       "ticker": "ASWC.DE",
       "name": "HANetf ICAV - Future of Defence UCITS ETF - Accumulating EUR",
       "advice": "TRIM",
-      "score": 6.34,
+      "score": 6.44,
       "theme": "DEFENCE",
-      "confidence": "MEDIUM"
-    },
-    {
-      "ticker": "IMIE.PA",
-      "name": "State Street SPDR MSCI ACWI IMI UCITS ETF",
-      "advice": "HOLD",
-      "score": 6.09,
-      "theme": "OTHER/BROAD",
-      "confidence": "HIGH"
-    },
-    {
-      "ticker": "XDWH.DE",
-      "name": "Xtrackers Europe Health Care Acc",
-      "advice": "TRIM",
-      "score": 5.9,
-      "theme": "HEALTH",
       "confidence": "MEDIUM"
     },
     {
       "ticker": "CSJP.MI",
       "name": "iShares VII PLC - iShares MSCI Japan ETF USD Acc",
       "advice": "HOLD",
-      "score": 5.78,
+      "score": 6.12,
       "theme": "OTHER/BROAD",
-      "confidence": "HIGH"
+      "confidence": "MEDIUM"
     },
     {
       "ticker": "EWSP.AS",
       "name": "iShares S&P 500 Equal Weight UCITS ETF USD (Acc)",
       "advice": "HOLD",
-      "score": 5.74,
+      "score": 5.88,
       "theme": "SP500-SECTOR",
       "confidence": "HIGH"
+    },
+    {
+      "ticker": "IMIE.PA",
+      "name": "State Street SPDR MSCI ACWI IMI UCITS ETF",
+      "advice": "HOLD",
+      "score": 5.43,
+      "theme": "OTHER/BROAD",
+      "confidence": "MEDIUM"
     },
     {
       "ticker": "DFEN.DE",
       "name": "VanEck Defense Acc",
       "advice": "HOLD",
-      "score": 5.28,
+      "score": 5.38,
       "theme": "OTHER/BROAD",
       "confidence": "MEDIUM"
     },
