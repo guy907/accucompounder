@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09",
+ "updated": "2026-12-10",
  "method": "Equal-weighted daily price returns of every real traded ticker (live holdings + realized exits), rebased 100. Price-only, no dividends/fees. Benchmarks URTH (MSCI World) + SPY, same window, free yfinance.",
  "constituents": [
   "CSJP.AS",
@@ -223,7 +223,8 @@
   "2026-12-04",
   "2026-12-07",
   "2026-12-08",
-  "2026-12-09"
+  "2026-12-09",
+  "2026-12-10"
  ],
  "active_basket_norm": [
   100.0,
@@ -424,7 +425,8 @@
   120.59,
   119.97,
   120.99,
-  121.57
+  121.67,
+  119.39
  ],
  "msci_world_norm": [
   100.0,
@@ -625,7 +627,8 @@
   106.67,
   105.87,
   106.31,
-  106.09
+  106.36,
+  103.54
  ],
  "sp500_norm": [
   100.0,
@@ -826,6 +829,7 @@
   107.7,
   106.67,
   107.15,
-  106.99
+  107.21,
+  104.41
  ]
 }

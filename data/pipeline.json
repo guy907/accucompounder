@@ -1,13 +1,14 @@
 {
-  "updated": "2026-12-09",
-  "stock_summary": "🟢 0 BUY | 🌀 0 ACCUMULATE | 🟡 8 HOLD | 🔶 0 TRIM | 🔴 0 SELL | 🏆 Top: DTE.DE (6.1), HALO (5.8), AD.AS (5.7)",
-  "etf_summary": "🟢 0 BUY | 🌀 0 ACCUMULATE | 🟡 13 HOLD | 🔶 0 TRIM | 🔴 2 SELL | 🏆 Top: ASWC.DE (6.7), USPY.DE (6.6), XDWH.DE (6.5) | 🤖 LLM 16/30 mislukt (2.59% gewicht neutraal)",
+  "updated": "2026-12-10",
+  "stock_summary": "🟢 0 BUY | ➕ 0 BIJKOOP | 🌀 0 ACCUMULATE | 🟡 6 HOLD | 🔶 0 TRIM | 🔴 1 SELL | 🏆 Top: DTE.DE (5.5), BOX (5.4), HALO (5.4)",
+  "etf_summary": "🟢 0 BUY | 🌀 0 ACCUMULATE | 🟡 13 HOLD | 🔶 0 TRIM | 🔴 2 SELL | 🏆 Top: ASWC.DE (6.7), XDWH.DE (6.5), USPY.DE (5.9) | 🤖 LLM 15/30 mislukt (2.43% gewicht neutraal)",
   "stock_distribution": {
     "BUY": 0,
+    "BIJKOOP": 0,
     "ACCUMULATE": 0,
-    "HOLD": 8,
+    "HOLD": 6,
     "TRIM": 0,
-    "SELL": 0,
+    "SELL": 1,
     "CONFLICT": 0
   },
   "etf_distribution": {
@@ -22,56 +23,49 @@
       "ticker": "DTE.DE",
       "name": "",
       "advice": "HOLD",
-      "score": 6.1,
-      "confidence": "HIGH"
-    },
-    {
-      "ticker": "HALO",
-      "name": "",
-      "advice": "HOLD",
-      "score": 5.81,
-      "confidence": "MEDIUM"
-    },
-    {
-      "ticker": "AD.AS",
-      "name": "",
-      "advice": "HOLD",
-      "score": 5.74,
+      "score": 5.51,
       "confidence": "HIGH"
     },
     {
       "ticker": "BOX",
       "name": "Box, Inc.",
       "advice": "HOLD",
-      "score": 5.71,
-      "confidence": "MEDIUM"
-    },
-    {
-      "ticker": "SMFG",
-      "name": "",
-      "advice": "HOLD",
-      "score": 5.09,
+      "score": 5.43,
       "confidence": "HIGH"
     },
     {
-      "ticker": "COHR",
-      "name": "Coherent Corp.",
+      "ticker": "HALO",
+      "name": "",
       "advice": "HOLD",
-      "score": 4.83,
+      "score": 5.43,
       "confidence": "MEDIUM"
     },
     {
-      "ticker": "ZETA",
-      "name": "Zeta Global Holdings Corp.",
+      "ticker": "BJRI",
+      "name": "BJ's Restaurants, Inc.",
       "advice": "HOLD",
-      "score": 4.63,
+      "score": 5.27,
       "confidence": "MEDIUM"
+    },
+    {
+      "ticker": "AD.AS",
+      "name": "",
+      "advice": "HOLD",
+      "score": 5.2,
+      "confidence": "HIGH"
     },
     {
       "ticker": "LLYVK",
       "name": "Liberty Live Holdings, Inc. - S",
       "advice": "HOLD",
-      "score": 4.47,
+      "score": 4.59,
+      "confidence": "MEDIUM"
+    },
+    {
+      "ticker": "SMFG",
+      "name": "",
+      "advice": "SELL",
+      "score": 3.2,
       "confidence": "MEDIUM"
     }
   ],
@@ -85,34 +79,34 @@
       "confidence": "MEDIUM"
     },
     {
-      "ticker": "USPY.DE",
-      "name": "L&G Cybersecurity Acc",
-      "advice": "HOLD",
-      "score": 6.58,
-      "theme": "TECH-THEMATIC",
-      "confidence": "MEDIUM"
-    },
-    {
       "ticker": "XDWH.DE",
       "name": "Xtrackers Europe Health Care Acc",
       "advice": "HOLD",
-      "score": 6.47,
+      "score": 6.51,
       "theme": "HEALTH",
+      "confidence": "HIGH"
+    },
+    {
+      "ticker": "USPY.DE",
+      "name": "L&G Cybersecurity Acc",
+      "advice": "HOLD",
+      "score": 5.88,
+      "theme": "TECH-THEMATIC",
       "confidence": "HIGH"
     },
     {
       "ticker": "EWSP.AS",
       "name": "iShares S&P 500 Equal Weight UCITS ETF USD (Acc)",
       "advice": "HOLD",
-      "score": 5.5,
+      "score": 5.64,
       "theme": "SP500-SECTOR",
-      "confidence": "MEDIUM"
+      "confidence": "HIGH"
     },
     {
-      "ticker": "CSJP.MI",
-      "name": "iShares VII PLC - iShares MSCI Japan ETF USD Acc",
+      "ticker": "DFEN.DE",
+      "name": "VanEck Defense Acc",
       "advice": "HOLD",
-      "score": 5.17,
+      "score": 5.51,
       "theme": "OTHER/BROAD",
       "confidence": "MEDIUM"
     },
@@ -141,14 +135,6 @@
       "confidence": "HIGH"
     },
     {
-      "ticker": "DFEN.DE",
-      "name": "VanEck Defense Acc",
-      "advice": "HOLD",
-      "score": 5.0,
-      "theme": "OTHER/BROAD",
-      "confidence": "HIGH"
-    },
-    {
       "ticker": "ECGH.L",
       "name": "L&G Multi-Strategy Enhanced Commodities GBP Hedged Acc UCITS",
       "advice": "HOLD",
@@ -162,6 +148,14 @@
       "advice": "HOLD",
       "score": 5.0,
       "theme": "COMMODITY",
+      "confidence": "HIGH"
+    },
+    {
+      "ticker": "QDVE.DE",
+      "name": "iShares S&P 500 Info Tech Acc",
+      "advice": "HOLD",
+      "score": 5.0,
+      "theme": "TECH-THEMATIC",
       "confidence": "HIGH"
     },
     {
@@ -181,19 +175,19 @@
       "confidence": "MEDIUM"
     },
     {
-      "ticker": "IMIE.PA",
-      "name": "State Street SPDR MSCI ACWI IMI UCITS ETF",
+      "ticker": "CSJP.MI",
+      "name": "iShares VII PLC - iShares MSCI Japan ETF USD Acc",
       "advice": "SELL",
-      "score": 4.72,
+      "score": 4.86,
       "theme": "OTHER/BROAD",
       "confidence": "HIGH"
     },
     {
-      "ticker": "QDVE.DE",
-      "name": "iShares S&P 500 Info Tech Acc",
-      "advice": "STRONG_SELL",
-      "score": 1.97,
-      "theme": "TECH-THEMATIC",
+      "ticker": "IMIE.PA",
+      "name": "State Street SPDR MSCI ACWI IMI UCITS ETF",
+      "advice": "SELL",
+      "score": 4.58,
+      "theme": "OTHER/BROAD",
       "confidence": "HIGH"
     }
   ],
