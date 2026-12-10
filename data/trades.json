@@ -1,12 +1,6 @@
 {
-  "updated": "2026-12-09",
+  "updated": "2026-12-10",
   "trades": [
-    {
-      "date": "2026-12-09 16:16",
-      "ticker": "NVDA",
-      "side": "BUY",
-      "note": "Conviction buy. See Methodology."
-    },
     {
       "date": "2026-12-04 11:53",
       "ticker": "AD.AS",
