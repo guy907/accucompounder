@@ -1,72 +1,72 @@
 {
-  "updated": "2026-12-11",
-  "stock_summary": "🟢 0 BUY | ➕ 0 BIJKOOP | 🌀 0 ACCUMULATE | 🟡 6 HOLD | 🔶 0 TRIM | 🔴 1 SELL | 🏆 Top: DTE.DE (5.1), HALO (4.7), AD.AS (4.5)",
-  "etf_summary": "🟢 0 BUY | ➕ 0 BIJKOOP | 🌀 0 ACCUMULATE | 🟡 8 HOLD | 🔶 0 TRIM | 🔴 7 SELL | 🏆 Top: USPY.DE (7.3), ASWC.DE (6.4), XDWH.DE (6.2) | 🤖 LLM 16/30 mislukt (2.59% gewicht neutraal)",
+  "updated": "2026-12-14",
+  "stock_summary": "🟢 0 BUY | ➕ 2 BIJKOOP | 🌀 0 ACCUMULATE | 🟡 5 HOLD | 🔶 0 TRIM | 🔴 0 SELL | 🏆 Top: HALO (5.0), DTE.DE (5.0), BOX (4.6)",
+  "etf_summary": "🟢 0 BUY | ➕ 0 BIJKOOP | 🌀 0 ACCUMULATE | 🟡 14 HOLD | 🔶 0 TRIM | 🔴 1 SELL | 🏆 Top: USPY.DE (6.8), ASWC.DE (6.6), DFEN.DE (6.5) | 📅 koers: 15/15 op koers >2d | 🤖 LLM 15/30 mislukt (2.43% gewicht neutraal)",
   "stock_distribution": {
     "BUY": 0,
-    "BIJKOOP": 0,
+    "BIJKOOP": 2,
     "ACCUMULATE": 0,
-    "HOLD": 6,
+    "HOLD": 5,
     "TRIM": 0,
-    "SELL": 1,
+    "SELL": 0,
     "CONFLICT": 0
   },
   "etf_distribution": {
     "BUY": 0,
     "BIJKOOP": 0,
     "ACCUMULATE": 0,
-    "HOLD": 8,
+    "HOLD": 14,
     "TRIM": 0,
-    "SELL": 7
+    "SELL": 1
   },
   "stocks_watch": [
+    {
+      "ticker": "HALO",
+      "name": "",
+      "advice": "BIJKOOP",
+      "score": 5.01,
+      "confidence": "HIGH"
+    },
     {
       "ticker": "DTE.DE",
       "name": "",
       "advice": "HOLD",
-      "score": 5.09,
+      "score": 4.97,
       "confidence": "HIGH"
     },
     {
-      "ticker": "HALO",
-      "name": "",
+      "ticker": "BOX",
+      "name": "Box, Inc.",
       "advice": "HOLD",
-      "score": 4.7,
-      "confidence": "MEDIUM"
-    },
-    {
-      "ticker": "AD.AS",
-      "name": "",
-      "advice": "HOLD",
-      "score": 4.45,
+      "score": 4.57,
       "confidence": "HIGH"
     },
     {
       "ticker": "BJRI",
       "name": "BJ's Restaurants, Inc.",
       "advice": "HOLD",
-      "score": 4.45,
-      "confidence": "MEDIUM"
+      "score": 4.55,
+      "confidence": "HIGH"
     },
     {
-      "ticker": "BOX",
-      "name": "Box, Inc.",
-      "advice": "HOLD",
-      "score": 4.42,
+      "ticker": "AD.AS",
+      "name": "",
+      "advice": "BIJKOOP",
+      "score": 4.44,
       "confidence": "HIGH"
     },
     {
       "ticker": "LLYVK",
       "name": "Liberty Live Holdings, Inc. - S",
       "advice": "HOLD",
-      "score": 3.8,
+      "score": 3.78,
       "confidence": "MEDIUM"
     },
     {
       "ticker": "SMFG",
       "name": "",
-      "advice": "SELL",
-      "score": 3.25,
+      "advice": "HOLD",
+      "score": 3.37,
       "confidence": "MEDIUM"
     }
   ],
@@ -75,37 +75,85 @@
       "ticker": "USPY.DE",
       "name": "L&G Cybersecurity Acc",
       "advice": "HOLD",
-      "score": 7.27,
+      "score": 6.75,
       "theme": "TECH-THEMATIC",
-      "confidence": "MEDIUM"
+      "confidence": "HIGH"
     },
     {
       "ticker": "ASWC.DE",
       "name": "HANetf ICAV - Future of Defence UCITS ETF - Accumulating EUR",
       "advice": "HOLD",
-      "score": 6.37,
+      "score": 6.56,
       "theme": "DEFENCE",
-      "confidence": "MEDIUM"
-    },
-    {
-      "ticker": "XDWH.DE",
-      "name": "Xtrackers Europe Health Care Acc",
-      "advice": "HOLD",
-      "score": 6.15,
-      "theme": "HEALTH",
       "confidence": "MEDIUM"
     },
     {
       "ticker": "DFEN.DE",
       "name": "VanEck Defense Acc",
       "advice": "HOLD",
-      "score": 5.75,
+      "score": 6.46,
       "theme": "OTHER/BROAD",
       "confidence": "HIGH"
     },
     {
-      "ticker": "ECGH.L",
-      "name": "L&G Multi-Strategy Enhanced Commodities GBP Hedged Acc UCITS",
+      "ticker": "XDWH.DE",
+      "name": "Xtrackers Europe Health Care Acc",
+      "advice": "HOLD",
+      "score": 5.92,
+      "theme": "HEALTH",
+      "confidence": "HIGH"
+    },
+    {
+      "ticker": "BNKE.PA",
+      "name": "Amundi Euro Stoxx Banks UCITS ETF Acc",
+      "advice": "HOLD",
+      "score": 5.0,
+      "theme": "FINANCIALS",
+      "confidence": "HIGH"
+    },
+    {
+      "ticker": "COPM.MI",
+      "name": "Global X Copper Miners Acc",
+      "advice": "HOLD",
+      "score": 5.0,
+      "theme": "COMMODITY",
+      "confidence": "HIGH"
+    },
+    {
+      "ticker": "COPX.L",
+      "name": "Global X Copper Miners UCITS ETF USD Acc",
+      "advice": "HOLD",
+      "score": 5.0,
+      "theme": "COMMODITY",
+      "confidence": "HIGH"
+    },
+    {
+      "ticker": "CSJP.MI",
+      "name": "iShares VII PLC - iShares MSCI Japan ETF USD Acc",
+      "advice": "HOLD",
+      "score": 5.0,
+      "theme": "OTHER/BROAD",
+      "confidence": "HIGH"
+    },
+    {
+      "ticker": "EWSP.AS",
+      "name": "iShares S&P 500 Equal Weight UCITS ETF USD (Acc)",
+      "advice": "HOLD",
+      "score": 5.0,
+      "theme": "SP500-SECTOR",
+      "confidence": "HIGH"
+    },
+    {
+      "ticker": "IMIE.PA",
+      "name": "State Street SPDR MSCI ACWI IMI UCITS ETF",
+      "advice": "HOLD",
+      "score": 5.0,
+      "theme": "OTHER/BROAD",
+      "confidence": "HIGH"
+    },
+    {
+      "ticker": "LYTR.DE",
+      "name": "Lyxor Commodities Refinitiv/CoreCommodity CRB TR UCITS ETF -",
       "advice": "HOLD",
       "score": 5.0,
       "theme": "COMMODITY",
@@ -136,58 +184,10 @@
       "confidence": "MEDIUM"
     },
     {
-      "ticker": "EWSP.AS",
-      "name": "iShares S&P 500 Equal Weight UCITS ETF USD (Acc)",
-      "advice": "SELL",
-      "score": 4.92,
-      "theme": "SP500-SECTOR",
-      "confidence": "MEDIUM"
-    },
-    {
-      "ticker": "IMIE.PA",
-      "name": "State Street SPDR MSCI ACWI IMI UCITS ETF",
-      "advice": "SELL",
-      "score": 4.43,
-      "theme": "OTHER/BROAD",
-      "confidence": "HIGH"
-    },
-    {
-      "ticker": "CSJP.MI",
-      "name": "iShares VII PLC - iShares MSCI Japan ETF USD Acc",
-      "advice": "SELL",
-      "score": 4.2,
-      "theme": "OTHER/BROAD",
-      "confidence": "MEDIUM"
-    },
-    {
-      "ticker": "BNKE.PA",
-      "name": "Amundi Euro Stoxx Banks UCITS ETF Acc",
+      "ticker": "ECGH.L",
+      "name": "L&G Multi-Strategy Enhanced Commodities GBP Hedged Acc UCITS",
       "advice": "STRONG_SELL",
-      "score": 2.68,
-      "theme": "FINANCIALS",
-      "confidence": "HIGH"
-    },
-    {
-      "ticker": "LYTR.DE",
-      "name": "Lyxor Commodities Refinitiv/CoreCommodity CRB TR UCITS ETF -",
-      "advice": "STRONG_SELL",
-      "score": 2.11,
-      "theme": "COMMODITY",
-      "confidence": "MEDIUM"
-    },
-    {
-      "ticker": "COPM.MI",
-      "name": "Global X Copper Miners Acc",
-      "advice": "STRONG_SELL",
-      "score": 1.13,
-      "theme": "COMMODITY",
-      "confidence": "HIGH"
-    },
-    {
-      "ticker": "COPX.L",
-      "name": "Global X Copper Miners UCITS ETF USD Acc",
-      "advice": "STRONG_SELL",
-      "score": 0.83,
+      "score": 2.37,
       "theme": "COMMODITY",
       "confidence": "HIGH"
     }

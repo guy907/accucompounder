@@ -1,6 +1,12 @@
 {
-  "updated": "2026-12-11",
+  "updated": "2026-12-14",
   "trades": [
+    {
+      "date": "2026-12-14 17:27",
+      "ticker": "HALO",
+      "side": "BUY",
+      "note": "Conviction buy. See Methodology."
+    },
     {
       "date": "2026-12-04 11:53",
       "ticker": "AD.AS",
