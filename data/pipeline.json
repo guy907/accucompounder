@@ -1,7 +1,7 @@
 {
-  "updated": "2026-12-14",
-  "stock_summary": "🟢 0 BUY | ➕ 2 BIJKOOP | 🌀 0 ACCUMULATE | 🟡 5 HOLD | 🔶 0 TRIM | 🔴 0 SELL | 🏆 Top: HALO (5.0), DTE.DE (5.0), BOX (4.6)",
-  "etf_summary": "🟢 0 BUY | ➕ 0 BIJKOOP | 🌀 0 ACCUMULATE | 🟡 14 HOLD | 🔶 0 TRIM | 🔴 1 SELL | 🏆 Top: USPY.DE (6.8), ASWC.DE (6.6), DFEN.DE (6.5) | 📅 koers: 15/15 op koers >2d | 🤖 LLM 15/30 mislukt (2.43% gewicht neutraal)",
+  "updated": "2026-12-15",
+  "stock_summary": "🟢 0 BUY | ➕ 2 BIJKOOP | 🌀 0 ACCUMULATE | 🟡 5 HOLD | 🔶 0 TRIM | 🔴 0 SELL | 🏆 Top: HALO (5.5), BOX (5.3), BJRI (5.1)",
+  "etf_summary": "🟢 0 BUY | ➕ 0 BIJKOOP | 🌀 0 ACCUMULATE | 🟡 15 HOLD | 🔶 0 TRIM | 🔴 0 SELL | 🏆 Top: ASWC.DE (6.7), USPY.DE (6.6), DFEN.DE (6.4) | 📅 koers: 15/15 op koers >2d | 🤖 LLM 24/30 mislukt (3.88% gewicht neutraal)",
   "stock_distribution": {
     "BUY": 0,
     "BIJKOOP": 2,
@@ -15,83 +15,83 @@
     "BUY": 0,
     "BIJKOOP": 0,
     "ACCUMULATE": 0,
-    "HOLD": 14,
+    "HOLD": 15,
     "TRIM": 0,
-    "SELL": 1
+    "SELL": 0
   },
   "stocks_watch": [
     {
       "ticker": "HALO",
       "name": "",
       "advice": "BIJKOOP",
-      "score": 5.01,
-      "confidence": "HIGH"
-    },
-    {
-      "ticker": "DTE.DE",
-      "name": "",
-      "advice": "HOLD",
-      "score": 4.97,
-      "confidence": "HIGH"
+      "score": 5.53,
+      "confidence": "MEDIUM"
     },
     {
       "ticker": "BOX",
       "name": "Box, Inc.",
       "advice": "HOLD",
-      "score": 4.57,
+      "score": 5.31,
       "confidence": "HIGH"
     },
     {
       "ticker": "BJRI",
       "name": "BJ's Restaurants, Inc.",
       "advice": "HOLD",
-      "score": 4.55,
+      "score": 5.06,
       "confidence": "HIGH"
     },
     {
       "ticker": "AD.AS",
       "name": "",
       "advice": "BIJKOOP",
-      "score": 4.44,
+      "score": 4.81,
+      "confidence": "HIGH"
+    },
+    {
+      "ticker": "DTE.DE",
+      "name": "",
+      "advice": "HOLD",
+      "score": 4.65,
       "confidence": "HIGH"
     },
     {
       "ticker": "LLYVK",
       "name": "Liberty Live Holdings, Inc. - S",
       "advice": "HOLD",
-      "score": 3.78,
+      "score": 4.52,
       "confidence": "MEDIUM"
     },
     {
       "ticker": "SMFG",
       "name": "",
       "advice": "HOLD",
-      "score": 3.37,
+      "score": 3.22,
       "confidence": "MEDIUM"
     }
   ],
   "etf_queue": [
     {
-      "ticker": "USPY.DE",
-      "name": "L&G Cybersecurity Acc",
-      "advice": "HOLD",
-      "score": 6.75,
-      "theme": "TECH-THEMATIC",
-      "confidence": "HIGH"
-    },
-    {
       "ticker": "ASWC.DE",
       "name": "HANetf ICAV - Future of Defence UCITS ETF - Accumulating EUR",
       "advice": "HOLD",
-      "score": 6.56,
+      "score": 6.67,
       "theme": "DEFENCE",
+      "confidence": "HIGH"
+    },
+    {
+      "ticker": "USPY.DE",
+      "name": "L&G Cybersecurity Acc",
+      "advice": "HOLD",
+      "score": 6.57,
+      "theme": "TECH-THEMATIC",
       "confidence": "MEDIUM"
     },
     {
       "ticker": "DFEN.DE",
       "name": "VanEck Defense Acc",
       "advice": "HOLD",
-      "score": 6.46,
+      "score": 6.44,
       "theme": "OTHER/BROAD",
       "confidence": "HIGH"
     },
@@ -99,7 +99,7 @@
       "ticker": "XDWH.DE",
       "name": "Xtrackers Europe Health Care Acc",
       "advice": "HOLD",
-      "score": 5.92,
+      "score": 5.93,
       "theme": "HEALTH",
       "confidence": "HIGH"
     },
@@ -133,6 +133,14 @@
       "advice": "HOLD",
       "score": 5.0,
       "theme": "OTHER/BROAD",
+      "confidence": "HIGH"
+    },
+    {
+      "ticker": "ECGH.L",
+      "name": "L&G Multi-Strategy Enhanced Commodities GBP Hedged Acc UCITS",
+      "advice": "HOLD",
+      "score": 5.0,
+      "theme": "COMMODITY",
       "confidence": "HIGH"
     },
     {
@@ -181,14 +189,6 @@
       "advice": "HOLD",
       "score": 5.0,
       "theme": "OTHER/BROAD",
-      "confidence": "MEDIUM"
-    },
-    {
-      "ticker": "ECGH.L",
-      "name": "L&G Multi-Strategy Enhanced Commodities GBP Hedged Acc UCITS",
-      "advice": "STRONG_SELL",
-      "score": 2.37,
-      "theme": "COMMODITY",
       "confidence": "HIGH"
     }
   ],

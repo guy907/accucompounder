@@ -1,6 +1,13 @@
 {
-  "updated": "2026-12-14",
+  "updated": "2026-12-15",
   "trades": [
+    {
+      "date": "2026-12-15 19:01",
+      "ticker": "SMFG",
+      "side": "SELL",
+      "pnl_pct": 1.36,
+      "note": "Thesis review / risk trim. See Methodology."
+    },
     {
       "date": "2026-12-14 17:27",
       "ticker": "HALO",
