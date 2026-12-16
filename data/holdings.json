@@ -1,80 +1,80 @@
 {
-  "updated": "15-12-2026 19:30",
-  "etf_pnl_pct": 21.19,
-  "stock_pnl_pct": 13.53,
+  "updated": "16-12-2026 19:30",
+  "etf_pnl_pct": 21.12,
+  "stock_pnl_pct": 12.8,
   "etfs": [
     {
       "ticker": "USPY.DE",
-      "weight_pct": 32.96,
-      "pnl_pct": 86.12,
+      "weight_pct": 33.21,
+      "pnl_pct": 87.39,
       "status": "Core",
       "buy_date": "2026-04-21",
-      "days_held": 238,
+      "days_held": 239,
       "ann_pct": null
     },
     {
       "ticker": "XDWH.DE",
-      "weight_pct": 24.13,
-      "pnl_pct": 14.85,
+      "weight_pct": 24.15,
+      "pnl_pct": 14.93,
       "status": "Core",
       "buy_date": "2026-09-11",
-      "days_held": 95,
+      "days_held": 96,
       "ann_pct": null
     },
     {
       "ticker": "XCHA.DE",
-      "weight_pct": 15.48,
-      "pnl_pct": -6.17,
+      "weight_pct": 15.61,
+      "pnl_pct": -5.45,
       "status": "Core",
       "buy_date": "2026-08-17",
-      "days_held": 120,
+      "days_held": 121,
       "ann_pct": null
     },
     {
       "ticker": "ASWC.DE",
-      "weight_pct": 14.23,
-      "pnl_pct": 2.76,
+      "weight_pct": 13.9,
+      "pnl_pct": 0.28,
       "status": "Satellite",
       "buy_date": "2026-08-07",
-      "days_held": 130,
+      "days_held": 131,
       "ann_pct": null
     },
     {
       "ticker": "CSJP.AS",
-      "weight_pct": 13.2,
-      "pnl_pct": -1.89,
+      "weight_pct": 13.14,
+      "pnl_pct": -2.41,
       "status": "Satellite",
       "buy_date": "2026-08-21",
-      "days_held": 116,
+      "days_held": 117,
       "ann_pct": null
     }
   ],
   "stocks": [
     {
       "ticker": "HALO",
-      "weight_pct": 66.07,
-      "pnl_pct": 22.01,
+      "weight_pct": 66.4,
+      "pnl_pct": 21.35,
       "status": "Core",
       "buy_date": "2026-07-13",
-      "days_held": 155,
+      "days_held": 156,
       "ann_pct": null
     },
     {
       "ticker": "AD.AS",
-      "weight_pct": 18.72,
-      "pnl_pct": 0.89,
+      "weight_pct": 18.54,
+      "pnl_pct": -0.13,
       "status": "Core",
       "buy_date": "2026-12-04",
-      "days_held": 11,
+      "days_held": 12,
       "ann_pct": null
     },
     {
       "ticker": "DTE.DE",
-      "weight_pct": 15.21,
-      "pnl_pct": -1.08,
+      "weight_pct": 15.07,
+      "pnl_pct": -2.01,
       "status": "Core",
       "buy_date": "2026-12-02",
-      "days_held": 13,
+      "days_held": 14,
       "ann_pct": null
     }
   ],
@@ -89,18 +89,18 @@
     "n": 11
   },
   "allin_etf": {
-    "pct": 19.79,
+    "pct": 19.74,
     "n_exits": 2,
     "since": "2026-04-21",
-    "days": 238,
-    "period": "7.8 mo",
+    "days": 239,
+    "period": "7.9 mo",
     "ann_pct": null
   },
   "allin_stk": {
-    "pct": 9.27,
+    "pct": 9.03,
     "n_exits": 11,
     "since": "2026-03-10",
-    "days": 280,
+    "days": 281,
     "period": "9.2 mo",
     "ann_pct": null
   }
