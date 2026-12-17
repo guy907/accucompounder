@@ -1,7 +1,7 @@
 {
-  "updated": "2026-12-16",
-  "stock_summary": "🟢 0 BUY | ➕ 2 BIJKOOP | 🌀 0 ACCUMULATE | 🟡 4 HOLD | 🔶 0 TRIM | 🔴 0 SELL | 🏆 Top: HALO (5.9), AD.AS (5.2), DTE.DE (4.8)",
-  "etf_summary": "🟢 0 BUY | ➕ 0 BIJKOOP | 🌀 0 ACCUMULATE | 🟡 11 HOLD | 🔶 0 TRIM | 🔴 4 SELL | 🏆 Top: USPY.DE (6.7), ASWC.DE (6.6), DFEN.DE (6.6) | 🤖 LLM 23/30 mislukt (3.72% gewicht neutraal)",
+  "updated": "2026-12-17",
+  "stock_summary": "🟢 0 BUY | ➕ 2 BIJKOOP | 🌀 0 ACCUMULATE | 🟡 4 HOLD | 🔶 0 TRIM | 🔴 0 SELL | 🏆 Top: AD.AS (4.9), DTE.DE (4.5), BJRI (4.4)",
+  "etf_summary": "🟢 0 BUY | ➕ 0 BIJKOOP | 🌀 0 ACCUMULATE | 🟡 13 HOLD | 🔶 0 TRIM | 🔴 2 SELL | 🏆 Top: USPY.DE (6.6), ASWC.DE (6.5), DFEN.DE (5.8) | 🤖 LLM 24/30 mislukt (3.88% gewicht neutraal)",
   "stock_distribution": {
     "BUY": 0,
     "BIJKOOP": 2,
@@ -15,51 +15,51 @@
     "BUY": 0,
     "BIJKOOP": 0,
     "ACCUMULATE": 0,
-    "HOLD": 11,
+    "HOLD": 13,
     "TRIM": 0,
-    "SELL": 4
+    "SELL": 2
   },
   "stocks_watch": [
-    {
-      "ticker": "HALO",
-      "name": "",
-      "advice": "BIJKOOP",
-      "score": 5.92,
-      "confidence": "HIGH"
-    },
     {
       "ticker": "AD.AS",
       "name": "",
       "advice": "BIJKOOP",
-      "score": 5.22,
+      "score": 4.89,
       "confidence": "HIGH"
     },
     {
       "ticker": "DTE.DE",
       "name": "",
       "advice": "HOLD",
-      "score": 4.81,
-      "confidence": "HIGH"
-    },
-    {
-      "ticker": "BOX",
-      "name": "Box, Inc.",
-      "advice": "HOLD",
-      "score": 4.79,
+      "score": 4.51,
       "confidence": "HIGH"
     },
     {
       "ticker": "BJRI",
       "name": "BJ's Restaurants, Inc.",
       "advice": "HOLD",
-      "score": 4.77,
+      "score": 4.39,
       "confidence": "HIGH"
+    },
+    {
+      "ticker": "HALO",
+      "name": "",
+      "advice": "BIJKOOP",
+      "score": 4.14,
+      "confidence": "HIGH"
+    },
+    {
+      "ticker": "BOX",
+      "name": "Box, Inc.",
+      "advice": "HOLD",
+      "score": 3.99,
+      "confidence": "MEDIUM"
     },
     {
       "ticker": "LLYVK",
       "name": "Liberty Live Holdings, Inc. - S",
       "advice": "HOLD",
-      "score": 4.24,
+      "score": 3.88,
       "confidence": "MEDIUM"
     }
   ],
@@ -68,15 +68,15 @@
       "ticker": "USPY.DE",
       "name": "L&G Cybersecurity Acc",
       "advice": "HOLD",
-      "score": 6.65,
+      "score": 6.56,
       "theme": "TECH-THEMATIC",
-      "confidence": "HIGH"
+      "confidence": "MEDIUM"
     },
     {
       "ticker": "ASWC.DE",
       "name": "HANetf ICAV - Future of Defence UCITS ETF - Accumulating EUR",
       "advice": "HOLD",
-      "score": 6.64,
+      "score": 6.53,
       "theme": "DEFENCE",
       "confidence": "HIGH"
     },
@@ -84,7 +84,7 @@
       "ticker": "DFEN.DE",
       "name": "VanEck Defense Acc",
       "advice": "HOLD",
-      "score": 6.56,
+      "score": 5.76,
       "theme": "OTHER/BROAD",
       "confidence": "HIGH"
     },
@@ -92,9 +92,9 @@
       "ticker": "XDWH.DE",
       "name": "Xtrackers Europe Health Care Acc",
       "advice": "HOLD",
-      "score": 5.77,
+      "score": 5.75,
       "theme": "HEALTH",
-      "confidence": "MEDIUM"
+      "confidence": "HIGH"
     },
     {
       "ticker": "BNKE.PA",
@@ -102,6 +102,22 @@
       "advice": "HOLD",
       "score": 5.0,
       "theme": "FINANCIALS",
+      "confidence": "HIGH"
+    },
+    {
+      "ticker": "COPM.MI",
+      "name": "Global X Copper Miners Acc",
+      "advice": "HOLD",
+      "score": 5.0,
+      "theme": "COMMODITY",
+      "confidence": "HIGH"
+    },
+    {
+      "ticker": "COPX.L",
+      "name": "Global X Copper Miners UCITS ETF USD Acc",
+      "advice": "HOLD",
+      "score": 5.0,
+      "theme": "COMMODITY",
       "confidence": "HIGH"
     },
     {
@@ -156,7 +172,7 @@
       "ticker": "EWSP.AS",
       "name": "iShares S&P 500 Equal Weight UCITS ETF USD (Acc)",
       "advice": "STRONG_SELL",
-      "score": 3.09,
+      "score": 1.57,
       "theme": "SP500-SECTOR",
       "confidence": "HIGH"
     },
@@ -164,24 +180,8 @@
       "ticker": "SC0U.DE",
       "name": "Invesco STOXX Europe 600 Optimised Banks UCITS ETF",
       "advice": "STRONG_SELL",
-      "score": 1.09,
+      "score": 0.78,
       "theme": "FINANCIALS",
-      "confidence": "HIGH"
-    },
-    {
-      "ticker": "COPM.MI",
-      "name": "Global X Copper Miners Acc",
-      "advice": "STRONG_SELL",
-      "score": 0.86,
-      "theme": "COMMODITY",
-      "confidence": "HIGH"
-    },
-    {
-      "ticker": "COPX.L",
-      "name": "Global X Copper Miners UCITS ETF USD Acc",
-      "advice": "STRONG_SELL",
-      "score": 0.62,
-      "theme": "COMMODITY",
       "confidence": "HIGH"
     }
   ],
