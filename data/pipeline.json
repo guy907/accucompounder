@@ -1,14 +1,14 @@
 {
-  "updated": "2026-12-18",
-  "stock_summary": "🟢 0 BUY | ➕ 2 BIJKOOP | 🌀 0 ACCUMULATE | 🟡 3 HOLD | 🔶 0 TRIM | 🔴 1 SELL | 🏆 Top: HALO (5.0), DTE.DE (4.7), AD.AS (4.6)",
-  "etf_summary": "🟢 0 BUY | ➕ 0 BIJKOOP | 🌀 0 ACCUMULATE | 🟡 14 HOLD | 🔶 0 TRIM | 🔴 1 SELL | 🏆 Top: USPY.DE (6.6), XDWH.DE (6.5), ASWC.DE (6.4) | 🤖 LLM 24/30 mislukt (3.88% gewicht neutraal)",
+  "updated": "2026-12-21",
+  "stock_summary": "🟢 0 BUY | ➕ 3 BIJKOOP | 🌀 0 ACCUMULATE | 🟡 6 HOLD | 🔶 0 TRIM | 🔴 0 SELL | 🏆 Top: DTE.DE (6.5), AD.AS (5.7), AMZN (5.5)",
+  "etf_summary": "🟢 0 BUY | ➕ 0 BIJKOOP | 🌀 0 ACCUMULATE | 🟡 14 HOLD | 🔶 1 TRIM | 🔴 0 SELL | 🏆 Top: USPY.DE (6.7), ASWC.DE (6.5), XDWH.DE (6.2) | 📅 koers: 15/15 op koers >2d | 🤖 LLM 5/15 mislukt (1.62% gewicht neutraal)",
   "stock_distribution": {
     "BUY": 0,
-    "BIJKOOP": 2,
+    "BIJKOOP": 3,
     "ACCUMULATE": 0,
-    "HOLD": 3,
+    "HOLD": 6,
     "TRIM": 0,
-    "SELL": 1,
+    "SELL": 0,
     "CONFLICT": 0
   },
   "etf_distribution": {
@@ -16,85 +16,130 @@
     "BIJKOOP": 0,
     "ACCUMULATE": 0,
     "HOLD": 14,
-    "TRIM": 0,
-    "SELL": 1
+    "TRIM": 1,
+    "SELL": 0
   },
   "stocks_watch": [
     {
-      "ticker": "HALO",
-      "name": "",
-      "advice": "BIJKOOP",
-      "score": 5.04,
-      "confidence": "HIGH"
-    },
-    {
       "ticker": "DTE.DE",
       "name": "",
-      "advice": "HOLD",
-      "score": 4.66,
+      "advice": "BIJKOOP",
+      "score": 6.49,
       "confidence": "HIGH"
     },
     {
       "ticker": "AD.AS",
       "name": "",
       "advice": "BIJKOOP",
-      "score": 4.58,
+      "score": 5.71,
       "confidence": "HIGH"
     },
     {
-      "ticker": "BOX",
-      "name": "Box, Inc.",
+      "ticker": "AMZN",
+      "name": "Amazon.com, Inc.",
       "advice": "HOLD",
-      "score": 4.48,
+      "score": 5.5,
+      "confidence": "HIGH"
+    },
+    {
+      "ticker": "BTSG",
+      "name": "BrightSpring Health Services, I",
+      "advice": "HOLD",
+      "score": 5.43,
       "confidence": "MEDIUM"
     },
     {
-      "ticker": "LLYVK",
-      "name": "Liberty Live Holdings, Inc. - S",
-      "advice": "SELL",
-      "score": 4.21,
+      "ticker": "IQV",
+      "name": "IQVIA Holdings, Inc.",
+      "advice": "HOLD",
+      "score": 5.26,
       "confidence": "MEDIUM"
     },
     {
       "ticker": "BJRI",
       "name": "BJ's Restaurants, Inc.",
       "advice": "HOLD",
-      "score": 4.19,
+      "score": 5.07,
+      "confidence": "MEDIUM"
+    },
+    {
+      "ticker": "HALO",
+      "name": "",
+      "advice": "BIJKOOP",
+      "score": 4.84,
       "confidence": "HIGH"
+    },
+    {
+      "ticker": "LLYVK",
+      "name": "Liberty Live Holdings, Inc. - S",
+      "advice": "HOLD",
+      "score": 4.68,
+      "confidence": "HIGH"
+    },
+    {
+      "ticker": "BOX",
+      "name": "Box, Inc.",
+      "advice": "HOLD",
+      "score": 4.47,
+      "confidence": "MEDIUM"
     }
   ],
   "etf_queue": [
     {
       "ticker": "USPY.DE",
       "name": "L&G Cybersecurity Acc",
-      "advice": "HOLD",
-      "score": 6.6,
+      "advice": "TRIM",
+      "score": 6.73,
       "theme": "TECH-THEMATIC",
+      "confidence": "MEDIUM"
+    },
+    {
+      "ticker": "ASWC.DE",
+      "name": "HANetf ICAV - Future of Defence UCITS ETF - Accumulating EUR",
+      "advice": "HOLD",
+      "score": 6.55,
+      "theme": "DEFENCE",
       "confidence": "MEDIUM"
     },
     {
       "ticker": "XDWH.DE",
       "name": "Xtrackers Europe Health Care Acc",
       "advice": "HOLD",
-      "score": 6.48,
+      "score": 6.24,
       "theme": "HEALTH",
-      "confidence": "HIGH"
-    },
-    {
-      "ticker": "ASWC.DE",
-      "name": "HANetf ICAV - Future of Defence UCITS ETF - Accumulating EUR",
-      "advice": "HOLD",
-      "score": 6.37,
-      "theme": "DEFENCE",
       "confidence": "MEDIUM"
     },
     {
       "ticker": "DFEN.DE",
       "name": "VanEck Defense Acc",
       "advice": "HOLD",
-      "score": 5.32,
+      "score": 6.09,
       "theme": "OTHER/BROAD",
+      "confidence": "MEDIUM"
+    },
+    {
+      "ticker": "QDVE.DE",
+      "name": "iShares S&P 500 Info Tech Acc",
+      "advice": "HOLD",
+      "score": 5.28,
+      "theme": "TECH-THEMATIC",
       "confidence": "HIGH"
+    },
+    {
+      "ticker": "IMIE.PA",
+      "name": "State Street SPDR MSCI ACWI IMI UCITS ETF",
+      "advice": "HOLD",
+      "score": 5.16,
+      "theme": "OTHER/BROAD",
+      "confidence": "MEDIUM"
+    },
+    {
+      "ticker": "CSJP.MI",
+      "name": "iShares VII PLC - iShares MSCI Japan ETF USD Acc",
+      "advice": "HOLD",
+      "score": 5.01,
+      "theme": "OTHER/BROAD",
+      "confidence": "MEDIUM"
     },
     {
       "ticker": "BNKE.PA",
@@ -105,19 +150,19 @@
       "confidence": "HIGH"
     },
     {
-      "ticker": "COPX.L",
-      "name": "Global X Copper Miners UCITS ETF USD Acc",
+      "ticker": "COPM.MI",
+      "name": "Global X Copper Miners Acc",
       "advice": "HOLD",
       "score": 5.0,
       "theme": "COMMODITY",
       "confidence": "HIGH"
     },
     {
-      "ticker": "CSJP.MI",
-      "name": "iShares VII PLC - iShares MSCI Japan ETF USD Acc",
+      "ticker": "COPX.L",
+      "name": "Global X Copper Miners UCITS ETF USD Acc",
       "advice": "HOLD",
       "score": 5.0,
-      "theme": "OTHER/BROAD",
+      "theme": "COMMODITY",
       "confidence": "HIGH"
     },
     {
@@ -137,27 +182,11 @@
       "confidence": "HIGH"
     },
     {
-      "ticker": "IMIE.PA",
-      "name": "State Street SPDR MSCI ACWI IMI UCITS ETF",
-      "advice": "HOLD",
-      "score": 5.0,
-      "theme": "OTHER/BROAD",
-      "confidence": "HIGH"
-    },
-    {
       "ticker": "LYTR.DE",
       "name": "Lyxor Commodities Refinitiv/CoreCommodity CRB TR UCITS ETF -",
       "advice": "HOLD",
       "score": 5.0,
       "theme": "COMMODITY",
-      "confidence": "HIGH"
-    },
-    {
-      "ticker": "QDVE.DE",
-      "name": "iShares S&P 500 Info Tech Acc",
-      "advice": "HOLD",
-      "score": 5.0,
-      "theme": "TECH-THEMATIC",
       "confidence": "HIGH"
     },
     {
@@ -175,14 +204,6 @@
       "score": 5.0,
       "theme": "OTHER/BROAD",
       "confidence": "HIGH"
-    },
-    {
-      "ticker": "COPM.MI",
-      "name": "Global X Copper Miners Acc",
-      "advice": "STRONG_SELL",
-      "score": 0.59,
-      "theme": "COMMODITY",
-      "confidence": "MEDIUM"
     }
   ],
   "regime_note": "Market context only (log-only audit). No signal use."
