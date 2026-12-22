@@ -1,12 +1,12 @@
 {
-  "updated": "2026-12-21",
-  "stock_summary": "🟢 0 BUY | ➕ 3 BIJKOOP | 🌀 0 ACCUMULATE | 🟡 6 HOLD | 🔶 0 TRIM | 🔴 0 SELL | 🏆 Top: DTE.DE (6.5), AD.AS (5.7), AMZN (5.5)",
-  "etf_summary": "🟢 0 BUY | ➕ 0 BIJKOOP | 🌀 0 ACCUMULATE | 🟡 14 HOLD | 🔶 1 TRIM | 🔴 0 SELL | 🏆 Top: USPY.DE (6.7), ASWC.DE (6.5), XDWH.DE (6.2) | 📅 koers: 15/15 op koers >2d | 🤖 LLM 5/15 mislukt (1.62% gewicht neutraal)",
+  "updated": "2026-12-22",
+  "stock_summary": "🟢 0 BUY | ➕ 3 BIJKOOP | 🌀 0 ACCUMULATE | 🟡 3 HOLD | 🔶 0 TRIM | 🔴 0 SELL | 🏆 Top: DTE.DE (5.6), HALO (5.5), BJRI (5.5)",
+  "etf_summary": "🟢 0 BUY | ➕ 0 BIJKOOP | 🌀 0 ACCUMULATE | 🟡 13 HOLD | 🔶 1 TRIM | 🔴 1 SELL | 🏆 Top: ASWC.DE (6.6), DFEN.DE (6.3), XDWH.DE (6.2) | 📅 koers: 15/15 op koers >2d | 🤖 LLM 10/15 mislukt (3.24% gewicht neutraal)",
   "stock_distribution": {
     "BUY": 0,
     "BIJKOOP": 3,
     "ACCUMULATE": 0,
-    "HOLD": 6,
+    "HOLD": 3,
     "TRIM": 0,
     "SELL": 0,
     "CONFLICT": 0
@@ -15,129 +15,100 @@
     "BUY": 0,
     "BIJKOOP": 0,
     "ACCUMULATE": 0,
-    "HOLD": 14,
+    "HOLD": 13,
     "TRIM": 1,
-    "SELL": 0
+    "SELL": 1
   },
   "stocks_watch": [
     {
       "ticker": "DTE.DE",
       "name": "",
       "advice": "BIJKOOP",
-      "score": 6.49,
+      "score": 5.6,
+      "confidence": "HIGH"
+    },
+    {
+      "ticker": "HALO",
+      "name": "",
+      "advice": "BIJKOOP",
+      "score": 5.48,
+      "confidence": "HIGH"
+    },
+    {
+      "ticker": "BJRI",
+      "name": "BJ's Restaurants, Inc.",
+      "advice": "HOLD",
+      "score": 5.46,
       "confidence": "HIGH"
     },
     {
       "ticker": "AD.AS",
       "name": "",
       "advice": "BIJKOOP",
-      "score": 5.71,
-      "confidence": "HIGH"
-    },
-    {
-      "ticker": "AMZN",
-      "name": "Amazon.com, Inc.",
-      "advice": "HOLD",
-      "score": 5.5,
-      "confidence": "HIGH"
-    },
-    {
-      "ticker": "BTSG",
-      "name": "BrightSpring Health Services, I",
-      "advice": "HOLD",
-      "score": 5.43,
-      "confidence": "MEDIUM"
-    },
-    {
-      "ticker": "IQV",
-      "name": "IQVIA Holdings, Inc.",
-      "advice": "HOLD",
-      "score": 5.26,
-      "confidence": "MEDIUM"
-    },
-    {
-      "ticker": "BJRI",
-      "name": "BJ's Restaurants, Inc.",
-      "advice": "HOLD",
-      "score": 5.07,
-      "confidence": "MEDIUM"
-    },
-    {
-      "ticker": "HALO",
-      "name": "",
-      "advice": "BIJKOOP",
-      "score": 4.84,
+      "score": 5.29,
       "confidence": "HIGH"
     },
     {
       "ticker": "LLYVK",
       "name": "Liberty Live Holdings, Inc. - S",
       "advice": "HOLD",
-      "score": 4.68,
+      "score": 4.69,
       "confidence": "HIGH"
     },
     {
       "ticker": "BOX",
       "name": "Box, Inc.",
       "advice": "HOLD",
-      "score": 4.47,
+      "score": 4.36,
       "confidence": "MEDIUM"
     }
   ],
   "etf_queue": [
     {
-      "ticker": "USPY.DE",
-      "name": "L&G Cybersecurity Acc",
-      "advice": "TRIM",
-      "score": 6.73,
-      "theme": "TECH-THEMATIC",
-      "confidence": "MEDIUM"
-    },
-    {
       "ticker": "ASWC.DE",
       "name": "HANetf ICAV - Future of Defence UCITS ETF - Accumulating EUR",
       "advice": "HOLD",
-      "score": 6.55,
+      "score": 6.64,
       "theme": "DEFENCE",
-      "confidence": "MEDIUM"
-    },
-    {
-      "ticker": "XDWH.DE",
-      "name": "Xtrackers Europe Health Care Acc",
-      "advice": "HOLD",
-      "score": 6.24,
-      "theme": "HEALTH",
       "confidence": "MEDIUM"
     },
     {
       "ticker": "DFEN.DE",
       "name": "VanEck Defense Acc",
       "advice": "HOLD",
-      "score": 6.09,
+      "score": 6.29,
       "theme": "OTHER/BROAD",
       "confidence": "MEDIUM"
     },
     {
-      "ticker": "QDVE.DE",
-      "name": "iShares S&P 500 Info Tech Acc",
+      "ticker": "XDWH.DE",
+      "name": "Xtrackers Europe Health Care Acc",
       "advice": "HOLD",
-      "score": 5.28,
+      "score": 6.19,
+      "theme": "HEALTH",
+      "confidence": "MEDIUM"
+    },
+    {
+      "ticker": "USPY.DE",
+      "name": "L&G Cybersecurity Acc",
+      "advice": "TRIM",
+      "score": 5.89,
       "theme": "TECH-THEMATIC",
-      "confidence": "HIGH"
+      "confidence": "MEDIUM"
     },
     {
       "ticker": "IMIE.PA",
       "name": "State Street SPDR MSCI ACWI IMI UCITS ETF",
       "advice": "HOLD",
-      "score": 5.16,
+      "score": 5.37,
       "theme": "OTHER/BROAD",
-      "confidence": "MEDIUM"
+      "confidence": "HIGH"
     },
     {
       "ticker": "CSJP.MI",
       "name": "iShares VII PLC - iShares MSCI Japan ETF USD Acc",
       "advice": "HOLD",
-      "score": 5.01,
+      "score": 5.2,
       "theme": "OTHER/BROAD",
       "confidence": "MEDIUM"
     },
@@ -190,6 +161,14 @@
       "confidence": "HIGH"
     },
     {
+      "ticker": "QDVE.DE",
+      "name": "iShares S&P 500 Info Tech Acc",
+      "advice": "HOLD",
+      "score": 5.0,
+      "theme": "TECH-THEMATIC",
+      "confidence": "HIGH"
+    },
+    {
       "ticker": "SC0U.DE",
       "name": "Invesco STOXX Europe 600 Optimised Banks UCITS ETF",
       "advice": "HOLD",
@@ -200,8 +179,8 @@
     {
       "ticker": "XCHA.DE",
       "name": "Xtrackers CSI 300 China Acc",
-      "advice": "HOLD",
-      "score": 5.0,
+      "advice": "SELL",
+      "score": 4.84,
       "theme": "OTHER/BROAD",
       "confidence": "HIGH"
     }
