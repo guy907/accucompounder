@@ -1,13 +1,13 @@
 {
-  "updated": "2026-12-22",
-  "stock_summary": "🟢 0 BUY | ➕ 3 BIJKOOP | 🌀 0 ACCUMULATE | 🟡 3 HOLD | 🔶 0 TRIM | 🔴 0 SELL | 🏆 Top: DTE.DE (5.6), HALO (5.5), BJRI (5.5)",
-  "etf_summary": "🟢 0 BUY | ➕ 0 BIJKOOP | 🌀 0 ACCUMULATE | 🟡 13 HOLD | 🔶 1 TRIM | 🔴 1 SELL | 🏆 Top: ASWC.DE (6.6), DFEN.DE (6.3), XDWH.DE (6.2) | 📅 koers: 15/15 op koers >2d | 🤖 LLM 10/15 mislukt (3.24% gewicht neutraal)",
+  "updated": "2026-12-23",
+  "stock_summary": "🟢 0 BUY | ➕ 2 BIJKOOP | 🌀 0 ACCUMULATE | 🟡 4 HOLD | 🔶 1 TRIM | 🔴 0 SELL | ⚠️ Healthcare 3/7 (43%) — sectorconcentratie risico! | 🏆 Top: DTE.DE (6.6), IQV (5.9), BTSG (5.7)",
+  "etf_summary": "🟢 0 BUY | ➕ 0 BIJKOOP | 🌀 0 ACCUMULATE | 🟡 13 HOLD | 🔶 1 TRIM | 🔴 1 SELL | 🏆 Top: ASWC.DE (6.6), XDWH.DE (6.3), DFEN.DE (6.1) | 📅 koers: 13/15 op koers >2d | 🤖 LLM 10/15 mislukt (3.24% gewicht neutraal)",
   "stock_distribution": {
     "BUY": 0,
-    "BIJKOOP": 3,
+    "BIJKOOP": 2,
     "ACCUMULATE": 0,
-    "HOLD": 3,
-    "TRIM": 0,
+    "HOLD": 4,
+    "TRIM": 1,
     "SELL": 0,
     "CONFLICT": 0
   },
@@ -23,43 +23,50 @@
     {
       "ticker": "DTE.DE",
       "name": "",
-      "advice": "BIJKOOP",
-      "score": 5.6,
+      "advice": "TRIM",
+      "score": 6.57,
       "confidence": "HIGH"
     },
     {
-      "ticker": "HALO",
-      "name": "",
-      "advice": "BIJKOOP",
-      "score": 5.48,
-      "confidence": "HIGH"
-    },
-    {
-      "ticker": "BJRI",
-      "name": "BJ's Restaurants, Inc.",
+      "ticker": "IQV",
+      "name": "IQVIA Holdings, Inc.",
       "advice": "HOLD",
-      "score": 5.46,
+      "score": 5.91,
+      "confidence": "HIGH"
+    },
+    {
+      "ticker": "BTSG",
+      "name": "BrightSpring Health Services, I",
+      "advice": "HOLD",
+      "score": 5.68,
       "confidence": "HIGH"
     },
     {
       "ticker": "AD.AS",
       "name": "",
       "advice": "BIJKOOP",
-      "score": 5.29,
+      "score": 5.45,
+      "confidence": "HIGH"
+    },
+    {
+      "ticker": "AMZN",
+      "name": "Amazon.com, Inc.",
+      "advice": "HOLD",
+      "score": 5.41,
+      "confidence": "HIGH"
+    },
+    {
+      "ticker": "HALO",
+      "name": "",
+      "advice": "BIJKOOP",
+      "score": 4.78,
       "confidence": "HIGH"
     },
     {
       "ticker": "LLYVK",
       "name": "Liberty Live Holdings, Inc. - S",
       "advice": "HOLD",
-      "score": 4.69,
-      "confidence": "HIGH"
-    },
-    {
-      "ticker": "BOX",
-      "name": "Box, Inc.",
-      "advice": "HOLD",
-      "score": 4.36,
+      "score": 3.38,
       "confidence": "MEDIUM"
     }
   ],
@@ -68,31 +75,31 @@
       "ticker": "ASWC.DE",
       "name": "HANetf ICAV - Future of Defence UCITS ETF - Accumulating EUR",
       "advice": "HOLD",
-      "score": 6.64,
+      "score": 6.56,
       "theme": "DEFENCE",
-      "confidence": "MEDIUM"
-    },
-    {
-      "ticker": "DFEN.DE",
-      "name": "VanEck Defense Acc",
-      "advice": "HOLD",
-      "score": 6.29,
-      "theme": "OTHER/BROAD",
       "confidence": "MEDIUM"
     },
     {
       "ticker": "XDWH.DE",
       "name": "Xtrackers Europe Health Care Acc",
       "advice": "HOLD",
-      "score": 6.19,
+      "score": 6.31,
       "theme": "HEALTH",
+      "confidence": "MEDIUM"
+    },
+    {
+      "ticker": "DFEN.DE",
+      "name": "VanEck Defense Acc",
+      "advice": "HOLD",
+      "score": 6.12,
+      "theme": "OTHER/BROAD",
       "confidence": "MEDIUM"
     },
     {
       "ticker": "USPY.DE",
       "name": "L&G Cybersecurity Acc",
       "advice": "TRIM",
-      "score": 5.89,
+      "score": 5.88,
       "theme": "TECH-THEMATIC",
       "confidence": "MEDIUM"
     },
@@ -100,7 +107,7 @@
       "ticker": "IMIE.PA",
       "name": "State Street SPDR MSCI ACWI IMI UCITS ETF",
       "advice": "HOLD",
-      "score": 5.37,
+      "score": 5.28,
       "theme": "OTHER/BROAD",
       "confidence": "HIGH"
     },
@@ -108,7 +115,7 @@
       "ticker": "CSJP.MI",
       "name": "iShares VII PLC - iShares MSCI Japan ETF USD Acc",
       "advice": "HOLD",
-      "score": 5.2,
+      "score": 5.19,
       "theme": "OTHER/BROAD",
       "confidence": "MEDIUM"
     },
@@ -180,9 +187,9 @@
       "ticker": "XCHA.DE",
       "name": "Xtrackers CSI 300 China Acc",
       "advice": "SELL",
-      "score": 4.84,
+      "score": 4.88,
       "theme": "OTHER/BROAD",
-      "confidence": "HIGH"
+      "confidence": "MEDIUM"
     }
   ],
   "regime_note": "Market context only (log-only audit). No signal use."
