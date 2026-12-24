@@ -1,12 +1,12 @@
 {
-  "updated": "2026-12-23",
-  "stock_summary": "🟢 0 BUY | ➕ 2 BIJKOOP | 🌀 0 ACCUMULATE | 🟡 4 HOLD | 🔶 1 TRIM | 🔴 0 SELL | ⚠️ Healthcare 3/7 (43%) — sectorconcentratie risico! | 🏆 Top: DTE.DE (6.6), IQV (5.9), BTSG (5.7)",
-  "etf_summary": "🟢 0 BUY | ➕ 0 BIJKOOP | 🌀 0 ACCUMULATE | 🟡 13 HOLD | 🔶 1 TRIM | 🔴 1 SELL | 🏆 Top: ASWC.DE (6.6), XDWH.DE (6.3), DFEN.DE (6.1) | 📅 koers: 13/15 op koers >2d | 🤖 LLM 10/15 mislukt (3.24% gewicht neutraal)",
+  "updated": "2026-12-24",
+  "stock_summary": "🟢 0 BUY | ➕ 2 BIJKOOP | 🌀 0 ACCUMULATE | 🟡 6 HOLD | 🔶 1 TRIM | 🔴 0 SELL | ⚠️ Healthcare 4/9 (44%) — sectorconcentratie risico! | 🏆 Top: AMRX (6.5), DTE.DE (6.4), HALO (6.0)",
+  "etf_summary": "🟢 0 BUY | ➕ 0 BIJKOOP | 🌀 0 ACCUMULATE | 🟡 24 HOLD | 🔶 1 TRIM | 🔴 1 SELL | 🏆 Top: PAUE.DE (7.0), 2B70.DE (6.8), NDIA.AS (6.7) | 🤖 LLM 8/26 mislukt (1.49% gewicht neutraal)",
   "stock_distribution": {
     "BUY": 0,
     "BIJKOOP": 2,
     "ACCUMULATE": 0,
-    "HOLD": 4,
+    "HOLD": 6,
     "TRIM": 1,
     "SELL": 0,
     "CONFLICT": 0
@@ -15,109 +15,219 @@
     "BUY": 0,
     "BIJKOOP": 0,
     "ACCUMULATE": 0,
-    "HOLD": 13,
+    "HOLD": 24,
     "TRIM": 1,
     "SELL": 1
   },
   "stocks_watch": [
     {
+      "ticker": "AMRX",
+      "name": "Amneal Pharmaceuticals, Inc.",
+      "advice": "HOLD",
+      "score": 6.48,
+      "confidence": "MEDIUM"
+    },
+    {
       "ticker": "DTE.DE",
       "name": "",
       "advice": "TRIM",
-      "score": 6.57,
-      "confidence": "HIGH"
-    },
-    {
-      "ticker": "IQV",
-      "name": "IQVIA Holdings, Inc.",
-      "advice": "HOLD",
-      "score": 5.91,
-      "confidence": "HIGH"
-    },
-    {
-      "ticker": "BTSG",
-      "name": "BrightSpring Health Services, I",
-      "advice": "HOLD",
-      "score": 5.68,
-      "confidence": "HIGH"
-    },
-    {
-      "ticker": "AD.AS",
-      "name": "",
-      "advice": "BIJKOOP",
-      "score": 5.45,
-      "confidence": "HIGH"
-    },
-    {
-      "ticker": "AMZN",
-      "name": "Amazon.com, Inc.",
-      "advice": "HOLD",
-      "score": 5.41,
+      "score": 6.38,
       "confidence": "HIGH"
     },
     {
       "ticker": "HALO",
       "name": "",
       "advice": "BIJKOOP",
-      "score": 4.78,
+      "score": 6.05,
       "confidence": "HIGH"
+    },
+    {
+      "ticker": "IQV",
+      "name": "IQVIA Holdings, Inc.",
+      "advice": "HOLD",
+      "score": 5.99,
+      "confidence": "HIGH"
+    },
+    {
+      "ticker": "AMZN",
+      "name": "Amazon.com, Inc.",
+      "advice": "HOLD",
+      "score": 5.66,
+      "confidence": "MEDIUM"
+    },
+    {
+      "ticker": "AD.AS",
+      "name": "",
+      "advice": "BIJKOOP",
+      "score": 5.54,
+      "confidence": "HIGH"
+    },
+    {
+      "ticker": "NFLX",
+      "name": "Netflix, Inc.",
+      "advice": "HOLD",
+      "score": 5.48,
+      "confidence": "MEDIUM"
+    },
+    {
+      "ticker": "BTSG",
+      "name": "BrightSpring Health Services, I",
+      "advice": "HOLD",
+      "score": 5.02,
+      "confidence": "MEDIUM"
     },
     {
       "ticker": "LLYVK",
       "name": "Liberty Live Holdings, Inc. - S",
       "advice": "HOLD",
-      "score": 3.38,
+      "score": 4.54,
       "confidence": "MEDIUM"
     }
   ],
   "etf_queue": [
     {
-      "ticker": "ASWC.DE",
-      "name": "HANetf ICAV - Future of Defence UCITS ETF - Accumulating EUR",
+      "ticker": "PAUE.DE",
+      "name": "Invesco MSCI Europe ESG Climate Paris Aligned UCITS EUR Acc",
       "advice": "HOLD",
-      "score": 6.56,
-      "theme": "DEFENCE",
-      "confidence": "MEDIUM"
-    },
-    {
-      "ticker": "XDWH.DE",
-      "name": "Xtrackers Europe Health Care Acc",
-      "advice": "HOLD",
-      "score": 6.31,
-      "theme": "HEALTH",
-      "confidence": "MEDIUM"
-    },
-    {
-      "ticker": "DFEN.DE",
-      "name": "VanEck Defense Acc",
-      "advice": "HOLD",
-      "score": 6.12,
+      "score": 7.04,
       "theme": "OTHER/BROAD",
       "confidence": "MEDIUM"
     },
     {
-      "ticker": "USPY.DE",
-      "name": "L&G Cybersecurity Acc",
-      "advice": "TRIM",
-      "score": 5.88,
-      "theme": "TECH-THEMATIC",
+      "ticker": "2B70.DE",
+      "name": "iShares Nasdaq US Biotechnology UCITS ETF USD (Acc)",
+      "advice": "HOLD",
+      "score": 6.77,
+      "theme": "HEALTH",
+      "confidence": "HIGH"
+    },
+    {
+      "ticker": "NDIA.AS",
+      "name": "iShares MSCI India UCITS ETF USD Acc",
+      "advice": "HOLD",
+      "score": 6.68,
+      "theme": "OTHER/BROAD",
+      "confidence": "MEDIUM"
+    },
+    {
+      "ticker": "JPGL.DE",
+      "name": "JPM Global Multi-Factor Equity",
+      "advice": "HOLD",
+      "score": 6.67,
+      "theme": "OTHER/BROAD",
+      "confidence": "MEDIUM"
+    },
+    {
+      "ticker": "QDVR.DE",
+      "name": "iShares S&P 500 Comm Services Acc",
+      "advice": "HOLD",
+      "score": 6.54,
+      "theme": "SP500-SECTOR",
+      "confidence": "HIGH"
+    },
+    {
+      "ticker": "QDVK.DE",
+      "name": "iShares S&P 500 Energy Acc",
+      "advice": "HOLD",
+      "score": 6.46,
+      "theme": "ENERGY",
+      "confidence": "MEDIUM"
+    },
+    {
+      "ticker": "ASWC.DE",
+      "name": "HANetf ICAV - Future of Defence UCITS ETF - Accumulating EUR",
+      "advice": "HOLD",
+      "score": 6.33,
+      "theme": "DEFENCE",
+      "confidence": "MEDIUM"
+    },
+    {
+      "ticker": "XCS5.DE",
+      "name": "Xtrackers MSCI India Swap UCITS ETF 1C",
+      "advice": "HOLD",
+      "score": 6.26,
+      "theme": "OTHER/BROAD",
+      "confidence": "HIGH"
+    },
+    {
+      "ticker": "IUSN.DE",
+      "name": "iShares MSCI World Small Cap Acc",
+      "advice": "HOLD",
+      "score": 6.24,
+      "theme": "OTHER/BROAD",
       "confidence": "MEDIUM"
     },
     {
       "ticker": "IMIE.PA",
       "name": "State Street SPDR MSCI ACWI IMI UCITS ETF",
       "advice": "HOLD",
-      "score": 5.28,
+      "score": 6.19,
       "theme": "OTHER/BROAD",
+      "confidence": "HIGH"
+    },
+    {
+      "ticker": "XDWH.DE",
+      "name": "Xtrackers Europe Health Care Acc",
+      "advice": "HOLD",
+      "score": 6.17,
+      "theme": "HEALTH",
+      "confidence": "HIGH"
+    },
+    {
+      "ticker": "XDWU.DE",
+      "name": "Xtrackers Europe Utilities Acc",
+      "advice": "HOLD",
+      "score": 6.08,
+      "theme": "OTHER/BROAD",
+      "confidence": "MEDIUM"
+    },
+    {
+      "ticker": "QDVH.DE",
+      "name": "iShares S&P 500 Financials Acc",
+      "advice": "HOLD",
+      "score": 6.06,
+      "theme": "FINANCIALS",
+      "confidence": "HIGH"
+    },
+    {
+      "ticker": "USPY.DE",
+      "name": "L&G Cybersecurity Acc",
+      "advice": "TRIM",
+      "score": 5.79,
+      "theme": "TECH-THEMATIC",
+      "confidence": "HIGH"
+    },
+    {
+      "ticker": "EWSP.AS",
+      "name": "iShares S&P 500 Equal Weight UCITS ETF USD (Acc)",
+      "advice": "HOLD",
+      "score": 5.65,
+      "theme": "SP500-SECTOR",
+      "confidence": "HIGH"
+    },
+    {
+      "ticker": "2B7B.DE",
+      "name": "iShares S&P 500 Materials Acc",
+      "advice": "HOLD",
+      "score": 5.43,
+      "theme": "INDUSTRY",
       "confidence": "HIGH"
     },
     {
       "ticker": "CSJP.MI",
       "name": "iShares VII PLC - iShares MSCI Japan ETF USD Acc",
       "advice": "HOLD",
-      "score": 5.19,
+      "score": 5.36,
       "theme": "OTHER/BROAD",
       "confidence": "MEDIUM"
+    },
+    {
+      "ticker": "DFEN.DE",
+      "name": "VanEck Defense Acc",
+      "advice": "HOLD",
+      "score": 5.32,
+      "theme": "OTHER/BROAD",
+      "confidence": "HIGH"
     },
     {
       "ticker": "BNKE.PA",
@@ -152,14 +262,6 @@
       "confidence": "HIGH"
     },
     {
-      "ticker": "EWSP.AS",
-      "name": "iShares S&P 500 Equal Weight UCITS ETF USD (Acc)",
-      "advice": "HOLD",
-      "score": 5.0,
-      "theme": "SP500-SECTOR",
-      "confidence": "HIGH"
-    },
-    {
       "ticker": "LYTR.DE",
       "name": "Lyxor Commodities Refinitiv/CoreCommodity CRB TR UCITS ETF -",
       "advice": "HOLD",
@@ -187,9 +289,9 @@
       "ticker": "XCHA.DE",
       "name": "Xtrackers CSI 300 China Acc",
       "advice": "SELL",
-      "score": 4.88,
+      "score": 4.23,
       "theme": "OTHER/BROAD",
-      "confidence": "MEDIUM"
+      "confidence": "HIGH"
     }
   ],
   "regime_note": "Market context only (log-only audit). No signal use."
