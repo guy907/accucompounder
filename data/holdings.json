@@ -1,5 +1,5 @@
 {
-  "updated": "24-12-2026 19:30",
+  "updated": "25-12-2026 19:30",
   "etf_pnl_pct": 28.74,
   "stock_pnl_pct": 17.29,
   "etfs": [
@@ -9,7 +9,7 @@
       "pnl_pct": 109.28,
       "status": "Core",
       "buy_date": "2026-04-21",
-      "days_held": 247,
+      "days_held": 248,
       "ann_pct": null
     },
     {
@@ -18,7 +18,7 @@
       "pnl_pct": 17.72,
       "status": "Core",
       "buy_date": "2026-09-11",
-      "days_held": 104,
+      "days_held": 105,
       "ann_pct": null
     },
     {
@@ -27,7 +27,7 @@
       "pnl_pct": -6.5,
       "status": "Satellite",
       "buy_date": "2026-08-17",
-      "days_held": 129,
+      "days_held": 130,
       "ann_pct": null
     },
     {
@@ -36,7 +36,7 @@
       "pnl_pct": 9.42,
       "status": "Satellite",
       "buy_date": "2026-08-07",
-      "days_held": 139,
+      "days_held": 140,
       "ann_pct": null
     },
     {
@@ -45,7 +45,7 @@
       "pnl_pct": 3.02,
       "status": "Satellite",
       "buy_date": "2026-08-21",
-      "days_held": 125,
+      "days_held": 126,
       "ann_pct": null
     }
   ],
@@ -56,7 +56,7 @@
       "pnl_pct": 25.39,
       "status": "Core",
       "buy_date": "2026-07-13",
-      "days_held": 164,
+      "days_held": 165,
       "ann_pct": null
     },
     {
@@ -65,7 +65,7 @@
       "pnl_pct": 2.76,
       "status": "Core",
       "buy_date": "2026-12-04",
-      "days_held": 20,
+      "days_held": 21,
       "ann_pct": null
     },
     {
@@ -74,7 +74,7 @@
       "pnl_pct": 6.15,
       "status": "Core",
       "buy_date": "2026-12-02",
-      "days_held": 22,
+      "days_held": 23,
       "ann_pct": null
     }
   ],
@@ -92,15 +92,15 @@
     "pct": 24.94,
     "n_exits": 2,
     "since": "2026-04-21",
-    "days": 247,
+    "days": 248,
     "period": "8.1 mo",
     "ann_pct": null
   },
   "allin_stk": {
-    "pct": 10.49,
+    "pct": 10.48,
     "n_exits": 11,
     "since": "2026-03-10",
-    "days": 289,
+    "days": 290,
     "period": "9.5 mo",
     "ann_pct": null
   }
