@@ -1,12 +1,12 @@
 {
-  "updated": "2026-12-28",
-  "stock_summary": "🟢 1 BUY | ➕ 2 BIJKOOP | 🌀 0 ACCUMULATE | 🟡 5 HOLD | 🔶 1 TRIM | 🔴 0 SELL | 📊 AMRX 40% | ⚠️ Healthcare 4/9 (44%) — sectorconcentratie risico! | 🏆 Top: DTE.DE (7.1), AMRX (6.7), HALO (6.2)",
-  "etf_summary": "🟢 0 BUY | ➕ 0 BIJKOOP | 🌀 0 ACCUMULATE | 🟡 24 HOLD | 🔶 2 TRIM | 🔴 0 SELL | 🏆 Top: IUSN.DE (7.8), PAUE.DE (7.8), ZPRX.DE (7.5) | 📅 koers: 26/26 op koers >2d | 🤖 LLM 26/26 mislukt (4.85% gewicht neutraal)",
+  "updated": "2026-12-29",
+  "stock_summary": "🟢 0 BUY | ➕ 2 BIJKOOP | 🌀 0 ACCUMULATE | 🟡 6 HOLD | 🔶 1 TRIM | 🔴 0 SELL | ⚠️ Healthcare 4/9 (44%) — sectorconcentratie risico! | 🏆 Top: DTE.DE (6.7), IQV (6.7), BTSG (6.6)",
+  "etf_summary": "🟢 0 BUY | ➕ 0 BIJKOOP | 🌀 1 ACCUMULATE | 🟡 25 HOLD | 🔶 1 TRIM | 🔴 0 SELL | 🏆 Top: MVEW.AS (8.1), IUSN.DE (8.0), QDVR.DE (7.8) | ⚠️ OTHER/BROAD 1/1 (100%) — themaconcentratie risico! | 📅 koers: 2/27 op koers >2d | 🤖 LLM 27/27 mislukt (4.85% gewicht neutraal)",
   "stock_distribution": {
-    "BUY": 1,
+    "BUY": 0,
     "BIJKOOP": 2,
     "ACCUMULATE": 0,
-    "HOLD": 5,
+    "HOLD": 6,
     "TRIM": 1,
     "SELL": 0,
     "CONFLICT": 0
@@ -14,9 +14,9 @@
   "etf_distribution": {
     "BUY": 0,
     "BIJKOOP": 0,
-    "ACCUMULATE": 0,
-    "HOLD": 24,
-    "TRIM": 2,
+    "ACCUMULATE": 1,
+    "HOLD": 25,
+    "TRIM": 1,
     "SELL": 0
   },
   "stocks_watch": [
@@ -24,113 +24,137 @@
       "ticker": "DTE.DE",
       "name": "",
       "advice": "TRIM",
-      "score": 7.06,
-      "confidence": "HIGH"
-    },
-    {
-      "ticker": "AMRX",
-      "name": "Amneal Pharmaceuticals, Inc.",
-      "advice": "BUY",
-      "score": 6.66,
-      "confidence": "MEDIUM"
-    },
-    {
-      "ticker": "HALO",
-      "name": "",
-      "advice": "BIJKOOP",
-      "score": 6.21,
+      "score": 6.74,
       "confidence": "HIGH"
     },
     {
       "ticker": "IQV",
       "name": "IQVIA Holdings, Inc.",
       "advice": "HOLD",
-      "score": 6.13,
-      "confidence": "MEDIUM"
-    },
-    {
-      "ticker": "CVLT",
-      "name": "Commvault Systems, Inc.",
-      "advice": "HOLD",
-      "score": 6.03,
-      "confidence": "MEDIUM"
-    },
-    {
-      "ticker": "AD.AS",
-      "name": "",
-      "advice": "BIJKOOP",
-      "score": 5.84,
-      "confidence": "HIGH"
-    },
-    {
-      "ticker": "AMZN",
-      "name": "Amazon.com, Inc.",
-      "advice": "HOLD",
-      "score": 5.7,
+      "score": 6.65,
       "confidence": "MEDIUM"
     },
     {
       "ticker": "BTSG",
       "name": "BrightSpring Health Services, I",
       "advice": "HOLD",
-      "score": 5.51,
+      "score": 6.56,
+      "confidence": "HIGH"
+    },
+    {
+      "ticker": "HALO",
+      "name": "",
+      "advice": "BIJKOOP",
+      "score": 6.43,
+      "confidence": "HIGH"
+    },
+    {
+      "ticker": "AD.AS",
+      "name": "",
+      "advice": "BIJKOOP",
+      "score": 6.21,
+      "confidence": "HIGH"
+    },
+    {
+      "ticker": "CVLT",
+      "name": "Commvault Systems, Inc.",
+      "advice": "HOLD",
+      "score": 6.06,
+      "confidence": "MEDIUM"
+    },
+    {
+      "ticker": "AMZN",
+      "name": "Amazon.com, Inc.",
+      "advice": "HOLD",
+      "score": 6.0,
+      "confidence": "MEDIUM"
+    },
+    {
+      "ticker": "AVAH",
+      "name": "Aveanna Healthcare Holdings Inc",
+      "advice": "HOLD",
+      "score": 5.74,
       "confidence": "MEDIUM"
     },
     {
       "ticker": "LLYVK",
       "name": "Liberty Live Holdings, Inc. - S",
       "advice": "HOLD",
-      "score": 4.74,
-      "confidence": "HIGH"
+      "score": 5.35,
+      "confidence": "MEDIUM"
     }
   ],
   "etf_queue": [
     {
+      "ticker": "MVEW.AS",
+      "name": "MVEW.AS",
+      "advice": "ACCUMULATE",
+      "score": 8.1,
+      "theme": "OTHER/BROAD",
+      "confidence": "MEDIUM"
+    },
+    {
       "ticker": "IUSN.DE",
       "name": "iShares MSCI World Small Cap Acc",
       "advice": "HOLD",
-      "score": 7.76,
+      "score": 7.96,
       "theme": "OTHER/BROAD",
       "confidence": "MEDIUM"
     },
     {
-      "ticker": "PAUE.DE",
-      "name": "Invesco MSCI Europe ESG Climate Paris Aligned UCITS EUR Acc",
+      "ticker": "QDVR.DE",
+      "name": "iShares S&P 500 Comm Services Acc",
       "advice": "HOLD",
-      "score": 7.75,
-      "theme": "OTHER/BROAD",
-      "confidence": "HIGH"
-    },
-    {
-      "ticker": "ZPRX.DE",
-      "name": "SPDR Europe Small Cap Value Acc",
-      "advice": "HOLD",
-      "score": 7.52,
-      "theme": "OTHER/BROAD",
-      "confidence": "HIGH"
-    },
-    {
-      "ticker": "XDWU.DE",
-      "name": "Xtrackers Europe Utilities Acc",
-      "advice": "HOLD",
-      "score": 7.41,
-      "theme": "OTHER/BROAD",
+      "score": 7.83,
+      "theme": "SP500-SECTOR",
       "confidence": "MEDIUM"
     },
     {
-      "ticker": "QDVK.DE",
-      "name": "iShares S&P 500 Energy Acc",
+      "ticker": "XGEN.DE",
+      "name": "Xtrackers MSCI Genomic Healthcare Innovation UCITS ETF 1C US",
       "advice": "HOLD",
-      "score": 7.25,
+      "score": 7.61,
+      "theme": "HEALTH",
+      "confidence": "HIGH"
+    },
+    {
+      "ticker": "XDW0.DE",
+      "name": "Xtrackers Europe Energy Acc",
+      "advice": "HOLD",
+      "score": 7.55,
       "theme": "ENERGY",
+      "confidence": "HIGH"
+    },
+    {
+      "ticker": "ZPRV.DE",
+      "name": "SPDR US Small Cap Value Acc",
+      "advice": "HOLD",
+      "score": 7.53,
+      "theme": "OTHER/BROAD",
       "confidence": "MEDIUM"
     },
     {
       "ticker": "IMIE.PA",
       "name": "State Street SPDR MSCI ACWI IMI UCITS ETF",
       "advice": "HOLD",
-      "score": 7.24,
+      "score": 7.42,
       "theme": "OTHER/BROAD",
+      "confidence": "HIGH"
+    },
+    {
+      "ticker": "EWSP.AS",
+      "name": "iShares S&P 500 Equal Weight UCITS ETF USD (Acc)",
+      "advice": "HOLD",
+      "score": 7.31,
+      "theme": "SP500-SECTOR",
+      "confidence": "HIGH"
+    },
+    {
+      "ticker": "ASWC.DE",
+      "name": "HANetf ICAV - Future of Defence UCITS ETF - Accumulating EUR",
+      "advice": "HOLD",
+      "score": 7.29,
+      "theme": "DEFENCE",
       "confidence": "HIGH"
     },
     {
@@ -142,42 +166,10 @@
       "confidence": "HIGH"
     },
     {
-      "ticker": "XCS5.DE",
-      "name": "Xtrackers MSCI India Swap UCITS ETF 1C",
-      "advice": "HOLD",
-      "score": 7.18,
-      "theme": "OTHER/BROAD",
-      "confidence": "HIGH"
-    },
-    {
-      "ticker": "QDV5.DE",
-      "name": "iShares MSCI India UCITS ETF USD Acc",
-      "advice": "HOLD",
-      "score": 7.17,
-      "theme": "OTHER/BROAD",
-      "confidence": "HIGH"
-    },
-    {
-      "ticker": "QDVR.DE",
-      "name": "iShares S&P 500 Comm Services Acc",
-      "advice": "HOLD",
-      "score": 7.16,
-      "theme": "SP500-SECTOR",
-      "confidence": "HIGH"
-    },
-    {
-      "ticker": "ASWC.DE",
-      "name": "HANetf ICAV - Future of Defence UCITS ETF - Accumulating EUR",
-      "advice": "TRIM",
-      "score": 7.15,
-      "theme": "DEFENCE",
-      "confidence": "HIGH"
-    },
-    {
       "ticker": "XDWH.DE",
       "name": "Xtrackers Europe Health Care Acc",
       "advice": "HOLD",
-      "score": 7.08,
+      "score": 7.22,
       "theme": "HEALTH",
       "confidence": "HIGH"
     },
@@ -185,31 +177,47 @@
       "ticker": "XDWF.DE",
       "name": "Xtrackers Europe Financials Acc",
       "advice": "HOLD",
-      "score": 7.06,
+      "score": 7.14,
       "theme": "FINANCIALS",
+      "confidence": "HIGH"
+    },
+    {
+      "ticker": "QDVK.DE",
+      "name": "iShares S&P 500 Energy Acc",
+      "advice": "HOLD",
+      "score": 7.08,
+      "theme": "ENERGY",
       "confidence": "MEDIUM"
     },
     {
-      "ticker": "EWSP.AS",
-      "name": "iShares S&P 500 Equal Weight UCITS ETF USD (Acc)",
+      "ticker": "QDV5.DE",
+      "name": "iShares MSCI India UCITS ETF USD Acc",
       "advice": "HOLD",
-      "score": 7.04,
-      "theme": "SP500-SECTOR",
+      "score": 7.07,
+      "theme": "OTHER/BROAD",
       "confidence": "HIGH"
     },
     {
-      "ticker": "BTEK.L",
-      "name": "iShares Nasdaq US Biotechnology UCITS ETF USD (Acc)",
+      "ticker": "NDIA.AS",
+      "name": "iShares MSCI India UCITS ETF USD Acc",
       "advice": "HOLD",
-      "score": 6.96,
-      "theme": "HEALTH",
+      "score": 7.02,
+      "theme": "OTHER/BROAD",
       "confidence": "HIGH"
+    },
+    {
+      "ticker": "QDVG.DE",
+      "name": "iShares S&P 500 Health Care Acc",
+      "advice": "HOLD",
+      "score": 6.87,
+      "theme": "HEALTH",
+      "confidence": "MEDIUM"
     },
     {
       "ticker": "DFEN.DE",
       "name": "VanEck Defense Acc",
       "advice": "HOLD",
-      "score": 6.95,
+      "score": 6.81,
       "theme": "OTHER/BROAD",
       "confidence": "HIGH"
     },
@@ -217,7 +225,7 @@
       "ticker": "CSJP.MI",
       "name": "iShares VII PLC - iShares MSCI Japan ETF USD Acc",
       "advice": "HOLD",
-      "score": 6.85,
+      "score": 6.7,
       "theme": "OTHER/BROAD",
       "confidence": "MEDIUM"
     },
@@ -225,7 +233,15 @@
       "ticker": "QDVE.DE",
       "name": "iShares S&P 500 Info Tech Acc",
       "advice": "HOLD",
-      "score": 5.48,
+      "score": 6.29,
+      "theme": "TECH-THEMATIC",
+      "confidence": "HIGH"
+    },
+    {
+      "ticker": "V9N.DE",
+      "name": "Global X Data Center REITS & Digital Infrastructure UCITS ET",
+      "advice": "HOLD",
+      "score": 5.6,
       "theme": "TECH-THEMATIC",
       "confidence": "HIGH"
     },
@@ -233,7 +249,7 @@
       "ticker": "XCHA.DE",
       "name": "Xtrackers CSI 300 China Acc",
       "advice": "HOLD",
-      "score": 5.44,
+      "score": 5.1,
       "theme": "OTHER/BROAD",
       "confidence": "HIGH"
     },
@@ -241,7 +257,15 @@
       "ticker": "BNKE.PA",
       "name": "Amundi Euro Stoxx Banks UCITS ETF Acc",
       "advice": "HOLD",
-      "score": 5.26,
+      "score": 5.07,
+      "theme": "FINANCIALS",
+      "confidence": "HIGH"
+    },
+    {
+      "ticker": "SC0U.DE",
+      "name": "Invesco STOXX Europe 600 Optimised Banks UCITS ETF",
+      "advice": "HOLD",
+      "score": 4.73,
       "theme": "FINANCIALS",
       "confidence": "HIGH"
     },
@@ -272,22 +296,6 @@
     {
       "ticker": "LYTR.DE",
       "name": "Lyxor Commodities Refinitiv/CoreCommodity CRB TR UCITS ETF -",
-      "advice": "HOLD",
-      "score": 4.5,
-      "theme": "COMMODITY",
-      "confidence": "HIGH"
-    },
-    {
-      "ticker": "SC0U.DE",
-      "name": "Invesco STOXX Europe 600 Optimised Banks UCITS ETF",
-      "advice": "HOLD",
-      "score": 4.5,
-      "theme": "FINANCIALS",
-      "confidence": "HIGH"
-    },
-    {
-      "ticker": "UEQU.DE",
-      "name": "UBS plc CMCI Ex-Agriculture SF UCITS A-acc",
       "advice": "HOLD",
       "score": 4.5,
       "theme": "COMMODITY",
