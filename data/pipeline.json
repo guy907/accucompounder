@@ -1,7 +1,7 @@
 {
-  "updated": "2026-12-29",
-  "stock_summary": "🟢 0 BUY | ➕ 2 BIJKOOP | 🌀 0 ACCUMULATE | 🟡 6 HOLD | 🔶 1 TRIM | 🔴 0 SELL | ⚠️ Healthcare 4/9 (44%) — sectorconcentratie risico! | 🏆 Top: DTE.DE (6.7), IQV (6.7), BTSG (6.6)",
-  "etf_summary": "🟢 0 BUY | ➕ 0 BIJKOOP | 🌀 1 ACCUMULATE | 🟡 25 HOLD | 🔶 1 TRIM | 🔴 0 SELL | 🏆 Top: MVEW.AS (8.1), IUSN.DE (8.0), QDVR.DE (7.8) | ⚠️ OTHER/BROAD 1/1 (100%) — themaconcentratie risico! | 📅 koers: 2/27 op koers >2d | 🤖 LLM 27/27 mislukt (4.85% gewicht neutraal)",
+  "updated": "2026-12-30",
+  "stock_summary": "🟢 0 BUY | ➕ 2 BIJKOOP | 🌀 0 ACCUMULATE | 🟡 6 HOLD | 🔶 1 TRIM | 🔴 0 SELL | 🏆 Top: DTE.DE (7.0), AD.AS (6.7), HALO (6.4)",
+  "etf_summary": "🟢 0 BUY | ➕ 0 BIJKOOP | 🌀 0 ACCUMULATE | 🟡 26 HOLD | 🔶 1 TRIM | 🔴 1 SELL | 🏆 Top: MVEW.AS (7.9), XDWI.DE (7.9), IUSN.DE (7.8) | 🤖 LLM 23/28 mislukt (3.99% gewicht neutraal)",
   "stock_distribution": {
     "BUY": 0,
     "BIJKOOP": 2,
@@ -14,73 +14,73 @@
   "etf_distribution": {
     "BUY": 0,
     "BIJKOOP": 0,
-    "ACCUMULATE": 1,
-    "HOLD": 25,
+    "ACCUMULATE": 0,
+    "HOLD": 26,
     "TRIM": 1,
-    "SELL": 0
+    "SELL": 1
   },
   "stocks_watch": [
     {
       "ticker": "DTE.DE",
       "name": "",
       "advice": "TRIM",
-      "score": 6.74,
-      "confidence": "HIGH"
-    },
-    {
-      "ticker": "IQV",
-      "name": "IQVIA Holdings, Inc.",
-      "advice": "HOLD",
-      "score": 6.65,
-      "confidence": "MEDIUM"
-    },
-    {
-      "ticker": "BTSG",
-      "name": "BrightSpring Health Services, I",
-      "advice": "HOLD",
-      "score": 6.56,
-      "confidence": "HIGH"
-    },
-    {
-      "ticker": "HALO",
-      "name": "",
-      "advice": "BIJKOOP",
-      "score": 6.43,
+      "score": 6.96,
       "confidence": "HIGH"
     },
     {
       "ticker": "AD.AS",
       "name": "",
       "advice": "BIJKOOP",
-      "score": 6.21,
+      "score": 6.7,
       "confidence": "HIGH"
     },
     {
-      "ticker": "CVLT",
-      "name": "Commvault Systems, Inc.",
-      "advice": "HOLD",
-      "score": 6.06,
-      "confidence": "MEDIUM"
+      "ticker": "HALO",
+      "name": "",
+      "advice": "BIJKOOP",
+      "score": 6.44,
+      "confidence": "HIGH"
     },
     {
-      "ticker": "AMZN",
-      "name": "Amazon.com, Inc.",
+      "ticker": "BTSG",
+      "name": "BrightSpring Health Services, I",
       "advice": "HOLD",
-      "score": 6.0,
-      "confidence": "MEDIUM"
-    },
-    {
-      "ticker": "AVAH",
-      "name": "Aveanna Healthcare Holdings Inc",
-      "advice": "HOLD",
-      "score": 5.74,
+      "score": 6.25,
       "confidence": "MEDIUM"
     },
     {
       "ticker": "LLYVK",
       "name": "Liberty Live Holdings, Inc. - S",
       "advice": "HOLD",
-      "score": 5.35,
+      "score": 6.17,
+      "confidence": "MEDIUM"
+    },
+    {
+      "ticker": "CVLT",
+      "name": "Commvault Systems, Inc.",
+      "advice": "HOLD",
+      "score": 5.92,
+      "confidence": "MEDIUM"
+    },
+    {
+      "ticker": "AMZN",
+      "name": "Amazon.com, Inc.",
+      "advice": "HOLD",
+      "score": 5.59,
+      "confidence": "HIGH"
+    },
+    {
+      "ticker": "IQV",
+      "name": "IQVIA Holdings, Inc.",
+      "advice": "HOLD",
+      "score": 5.52,
+      "confidence": "MEDIUM"
+    },
+    {
+      "ticker": "OKTA",
+      "name": "Okta, Inc.",
+      "advice": "HOLD",
+      "score": 5.09,
       "confidence": "MEDIUM"
     }
   ],
@@ -88,16 +88,24 @@
     {
       "ticker": "MVEW.AS",
       "name": "MVEW.AS",
-      "advice": "ACCUMULATE",
-      "score": 8.1,
+      "advice": "HOLD",
+      "score": 7.94,
       "theme": "OTHER/BROAD",
+      "confidence": "MEDIUM"
+    },
+    {
+      "ticker": "XDWI.DE",
+      "name": "Xtrackers Europe Industrials Acc",
+      "advice": "HOLD",
+      "score": 7.9,
+      "theme": "INDUSTRY",
       "confidence": "MEDIUM"
     },
     {
       "ticker": "IUSN.DE",
       "name": "iShares MSCI World Small Cap Acc",
       "advice": "HOLD",
-      "score": 7.96,
+      "score": 7.83,
       "theme": "OTHER/BROAD",
       "confidence": "MEDIUM"
     },
@@ -105,55 +113,71 @@
       "ticker": "QDVR.DE",
       "name": "iShares S&P 500 Comm Services Acc",
       "advice": "HOLD",
-      "score": 7.83,
+      "score": 7.69,
       "theme": "SP500-SECTOR",
       "confidence": "MEDIUM"
     },
     {
-      "ticker": "XGEN.DE",
-      "name": "Xtrackers MSCI Genomic Healthcare Innovation UCITS ETF 1C US",
+      "ticker": "AWAT.PA",
+      "name": "Amundi Water ESG Acc",
       "advice": "HOLD",
-      "score": 7.61,
-      "theme": "HEALTH",
-      "confidence": "HIGH"
+      "score": 7.6,
+      "theme": "OTHER/BROAD",
+      "confidence": "MEDIUM"
     },
     {
       "ticker": "XDW0.DE",
       "name": "Xtrackers Europe Energy Acc",
       "advice": "HOLD",
-      "score": 7.55,
+      "score": 7.45,
       "theme": "ENERGY",
-      "confidence": "HIGH"
+      "confidence": "MEDIUM"
     },
     {
       "ticker": "ZPRV.DE",
       "name": "SPDR US Small Cap Value Acc",
       "advice": "HOLD",
-      "score": 7.53,
+      "score": 7.41,
       "theme": "OTHER/BROAD",
+      "confidence": "MEDIUM"
+    },
+    {
+      "ticker": "XDWH.DE",
+      "name": "Xtrackers Europe Health Care Acc",
+      "advice": "HOLD",
+      "score": 7.3,
+      "theme": "HEALTH",
       "confidence": "MEDIUM"
     },
     {
       "ticker": "IMIE.PA",
       "name": "State Street SPDR MSCI ACWI IMI UCITS ETF",
       "advice": "HOLD",
-      "score": 7.42,
+      "score": 7.26,
       "theme": "OTHER/BROAD",
-      "confidence": "HIGH"
+      "confidence": "MEDIUM"
     },
     {
       "ticker": "EWSP.AS",
       "name": "iShares S&P 500 Equal Weight UCITS ETF USD (Acc)",
       "advice": "HOLD",
-      "score": 7.31,
+      "score": 7.17,
       "theme": "SP500-SECTOR",
       "confidence": "HIGH"
+    },
+    {
+      "ticker": "SPYU.DE",
+      "name": "SPDR MSCI Europe Utilities Acc",
+      "advice": "HOLD",
+      "score": 7.16,
+      "theme": "OTHER/BROAD",
+      "confidence": "MEDIUM"
     },
     {
       "ticker": "ASWC.DE",
       "name": "HANetf ICAV - Future of Defence UCITS ETF - Accumulating EUR",
       "advice": "HOLD",
-      "score": 7.29,
+      "score": 7.09,
       "theme": "DEFENCE",
       "confidence": "HIGH"
     },
@@ -161,31 +185,23 @@
       "ticker": "USPY.DE",
       "name": "L&G Cybersecurity Acc",
       "advice": "TRIM",
-      "score": 7.23,
+      "score": 7.06,
       "theme": "TECH-THEMATIC",
       "confidence": "HIGH"
     },
     {
-      "ticker": "XDWH.DE",
-      "name": "Xtrackers Europe Health Care Acc",
+      "ticker": "NDIA.AS",
+      "name": "iShares MSCI India UCITS ETF USD Acc",
       "advice": "HOLD",
-      "score": 7.22,
-      "theme": "HEALTH",
-      "confidence": "HIGH"
-    },
-    {
-      "ticker": "XDWF.DE",
-      "name": "Xtrackers Europe Financials Acc",
-      "advice": "HOLD",
-      "score": 7.14,
-      "theme": "FINANCIALS",
+      "score": 6.94,
+      "theme": "OTHER/BROAD",
       "confidence": "HIGH"
     },
     {
       "ticker": "QDVK.DE",
       "name": "iShares S&P 500 Energy Acc",
       "advice": "HOLD",
-      "score": 7.08,
+      "score": 6.91,
       "theme": "ENERGY",
       "confidence": "MEDIUM"
     },
@@ -193,39 +209,31 @@
       "ticker": "QDV5.DE",
       "name": "iShares MSCI India UCITS ETF USD Acc",
       "advice": "HOLD",
-      "score": 7.07,
+      "score": 6.89,
       "theme": "OTHER/BROAD",
       "confidence": "HIGH"
-    },
-    {
-      "ticker": "NDIA.AS",
-      "name": "iShares MSCI India UCITS ETF USD Acc",
-      "advice": "HOLD",
-      "score": 7.02,
-      "theme": "OTHER/BROAD",
-      "confidence": "HIGH"
-    },
-    {
-      "ticker": "QDVG.DE",
-      "name": "iShares S&P 500 Health Care Acc",
-      "advice": "HOLD",
-      "score": 6.87,
-      "theme": "HEALTH",
-      "confidence": "MEDIUM"
     },
     {
       "ticker": "DFEN.DE",
       "name": "VanEck Defense Acc",
       "advice": "HOLD",
-      "score": 6.81,
+      "score": 6.73,
       "theme": "OTHER/BROAD",
       "confidence": "HIGH"
+    },
+    {
+      "ticker": "XGEN.L",
+      "name": "Xtrackers MSCI Genomic Healthcare Innovation UCITS ETF 1C US",
+      "advice": "HOLD",
+      "score": 6.73,
+      "theme": "HEALTH",
+      "confidence": "MEDIUM"
     },
     {
       "ticker": "CSJP.MI",
       "name": "iShares VII PLC - iShares MSCI Japan ETF USD Acc",
       "advice": "HOLD",
-      "score": 6.7,
+      "score": 6.56,
       "theme": "OTHER/BROAD",
       "confidence": "MEDIUM"
     },
@@ -233,39 +241,39 @@
       "ticker": "QDVE.DE",
       "name": "iShares S&P 500 Info Tech Acc",
       "advice": "HOLD",
-      "score": 6.29,
+      "score": 6.26,
       "theme": "TECH-THEMATIC",
       "confidence": "HIGH"
     },
     {
-      "ticker": "V9N.DE",
+      "ticker": "VPNG.L",
       "name": "Global X Data Center REITS & Digital Infrastructure UCITS ET",
       "advice": "HOLD",
-      "score": 5.6,
+      "score": 5.59,
       "theme": "TECH-THEMATIC",
-      "confidence": "HIGH"
-    },
-    {
-      "ticker": "XCHA.DE",
-      "name": "Xtrackers CSI 300 China Acc",
-      "advice": "HOLD",
-      "score": 5.1,
-      "theme": "OTHER/BROAD",
       "confidence": "HIGH"
     },
     {
       "ticker": "BNKE.PA",
       "name": "Amundi Euro Stoxx Banks UCITS ETF Acc",
       "advice": "HOLD",
-      "score": 5.07,
+      "score": 5.1,
       "theme": "FINANCIALS",
+      "confidence": "HIGH"
+    },
+    {
+      "ticker": "XCHA.DE",
+      "name": "Xtrackers CSI 300 China Acc",
+      "advice": "HOLD",
+      "score": 4.96,
+      "theme": "OTHER/BROAD",
       "confidence": "HIGH"
     },
     {
       "ticker": "SC0U.DE",
       "name": "Invesco STOXX Europe 600 Optimised Banks UCITS ETF",
       "advice": "HOLD",
-      "score": 4.73,
+      "score": 4.63,
       "theme": "FINANCIALS",
       "confidence": "HIGH"
     },
@@ -296,8 +304,8 @@
     {
       "ticker": "LYTR.DE",
       "name": "Lyxor Commodities Refinitiv/CoreCommodity CRB TR UCITS ETF -",
-      "advice": "HOLD",
-      "score": 4.5,
+      "advice": "STRONG_SELL",
+      "score": 2.39,
       "theme": "COMMODITY",
       "confidence": "HIGH"
     }
