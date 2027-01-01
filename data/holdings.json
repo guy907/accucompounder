@@ -1,7 +1,7 @@
 {
-  "updated": "31-12-2026 19:30",
+  "updated": "01-01-2027 19:30",
   "etf_pnl_pct": 33.32,
-  "stock_pnl_pct": 16.73,
+  "stock_pnl_pct": 17.22,
   "etfs": [
     {
       "ticker": "USPY.DE",
@@ -52,8 +52,8 @@
   "stocks": [
     {
       "ticker": "HALO",
-      "weight_pct": 66.0,
-      "pnl_pct": 24.26,
+      "weight_pct": 66.12,
+      "pnl_pct": 25.06,
       "status": "Core",
       "buy_date": "2026-07-13",
       "days_held": 172,
@@ -61,8 +61,8 @@
     },
     {
       "ticker": "AD.AS",
-      "weight_pct": 18.24,
-      "pnl_pct": 2.46,
+      "weight_pct": 18.17,
+      "pnl_pct": 2.45,
       "status": "Core",
       "buy_date": "2026-12-04",
       "days_held": 28,
@@ -70,8 +70,8 @@
     },
     {
       "ticker": "DTE.DE",
-      "weight_pct": 15.77,
-      "pnl_pct": 6.87,
+      "weight_pct": 15.7,
+      "pnl_pct": 6.86,
       "status": "Core",
       "buy_date": "2026-12-02",
       "days_held": 30,
@@ -97,7 +97,7 @@
     "ann_pct": null
   },
   "allin_stk": {
-    "pct": 10.29,
+    "pct": 10.45,
     "n_exits": 11,
     "since": "2026-03-10",
     "days": 297,

@@ -1,7 +1,7 @@
 {
   "updated": "2027-01-01",
-  "stock_summary": "🟢 0 BUY | ➕ 2 BIJKOOP | 🌀 0 ACCUMULATE | 🟡 4 HOLD | 🔶 1 TRIM | 🔴 0 SELL | ⚠️ Healthcare 3/7 (43%) — sectorconcentratie risico! | 🏆 Top: AD.AS (6.1), DTE.DE (6.0), HALO (5.8)",
-  "etf_summary": "🟢 0 BUY | ➕ 0 BIJKOOP | 🌀 0 ACCUMULATE | 🟡 12 HOLD | 🔶 1 TRIM | 🔴 2 SELL | 🏆 Top: IMIE.PA (6.8), XDWH.DE (6.0), USPY.DE (5.7) | 🤖 LLM 10/15 mislukt (3.24% gewicht neutraal)",
+  "stock_summary": "🟢 0 BUY | ➕ 2 BIJKOOP | 🌀 0 ACCUMULATE | 🟡 4 HOLD | 🔶 1 TRIM | 🔴 0 SELL | ⚠️ Healthcare 3/7 (43%) — sectorconcentratie risico! | 🏆 Top: DTE.DE (6.4), HALO (6.1), BTSG (5.7)",
+  "etf_summary": "🟢 0 BUY | ➕ 0 BIJKOOP | 🌀 0 ACCUMULATE | 🟡 12 HOLD | 🔶 1 TRIM | 🔴 2 SELL | 🏆 Top: XDWH.DE (6.5), ASWC.DE (6.3), IMIE.PA (6.3) | 🤖 LLM 10/15 mislukt (3.24% gewicht neutraal)",
   "stock_distribution": {
     "BUY": 0,
     "BIJKOOP": 2,
@@ -21,101 +21,93 @@
   },
   "stocks_watch": [
     {
-      "ticker": "AD.AS",
-      "name": "",
-      "advice": "BIJKOOP",
-      "score": 6.09,
-      "confidence": "HIGH"
-    },
-    {
       "ticker": "DTE.DE",
       "name": "",
       "advice": "TRIM",
-      "score": 6.0,
+      "score": 6.38,
       "confidence": "HIGH"
     },
     {
       "ticker": "HALO",
       "name": "",
       "advice": "BIJKOOP",
-      "score": 5.82,
-      "confidence": "HIGH"
-    },
-    {
-      "ticker": "AMZN",
-      "name": "Amazon.com, Inc.",
-      "advice": "HOLD",
-      "score": 5.79,
-      "confidence": "HIGH"
-    },
-    {
-      "ticker": "LLYVK",
-      "name": "Liberty Live Holdings, Inc. - S",
-      "advice": "HOLD",
-      "score": 5.48,
+      "score": 6.06,
       "confidence": "HIGH"
     },
     {
       "ticker": "BTSG",
       "name": "BrightSpring Health Services, I",
       "advice": "HOLD",
-      "score": 5.37,
+      "score": 5.73,
+      "confidence": "HIGH"
+    },
+    {
+      "ticker": "AD.AS",
+      "name": "",
+      "advice": "BIJKOOP",
+      "score": 5.68,
+      "confidence": "HIGH"
+    },
+    {
+      "ticker": "AMZN",
+      "name": "Amazon.com, Inc.",
+      "advice": "HOLD",
+      "score": 5.63,
+      "confidence": "HIGH"
+    },
+    {
+      "ticker": "LLYVK",
+      "name": "Liberty Live Holdings, Inc. - S",
+      "advice": "HOLD",
+      "score": 4.88,
       "confidence": "MEDIUM"
     },
     {
       "ticker": "IQV",
       "name": "IQVIA Holdings, Inc.",
       "advice": "HOLD",
-      "score": 4.06,
+      "score": 4.16,
       "confidence": "HIGH"
     }
   ],
   "etf_queue": [
     {
-      "ticker": "IMIE.PA",
-      "name": "State Street SPDR MSCI ACWI IMI UCITS ETF",
-      "advice": "HOLD",
-      "score": 6.84,
-      "theme": "OTHER/BROAD",
-      "confidence": "MEDIUM"
-    },
-    {
       "ticker": "XDWH.DE",
       "name": "Xtrackers Europe Health Care Acc",
       "advice": "HOLD",
-      "score": 6.0,
+      "score": 6.52,
       "theme": "HEALTH",
+      "confidence": "MEDIUM"
+    },
+    {
+      "ticker": "ASWC.DE",
+      "name": "HANetf ICAV - Future of Defence UCITS ETF - Accumulating EUR",
+      "advice": "HOLD",
+      "score": 6.27,
+      "theme": "DEFENCE",
+      "confidence": "MEDIUM"
+    },
+    {
+      "ticker": "IMIE.PA",
+      "name": "State Street SPDR MSCI ACWI IMI UCITS ETF",
+      "advice": "HOLD",
+      "score": 6.27,
+      "theme": "OTHER/BROAD",
       "confidence": "MEDIUM"
     },
     {
       "ticker": "USPY.DE",
       "name": "L&G Cybersecurity Acc",
       "advice": "TRIM",
-      "score": 5.73,
+      "score": 6.04,
       "theme": "TECH-THEMATIC",
-      "confidence": "HIGH"
-    },
-    {
-      "ticker": "ASWC.DE",
-      "name": "HANetf ICAV - Future of Defence UCITS ETF - Accumulating EUR",
-      "advice": "HOLD",
-      "score": 5.69,
-      "theme": "DEFENCE",
       "confidence": "MEDIUM"
-    },
-    {
-      "ticker": "EWSP.AS",
-      "name": "iShares S&P 500 Equal Weight UCITS ETF USD (Acc)",
-      "advice": "HOLD",
-      "score": 5.28,
-      "theme": "SP500-SECTOR",
-      "confidence": "HIGH"
     },
     {
       "ticker": "CSJP.MI",
       "name": "iShares VII PLC - iShares MSCI Japan ETF USD Acc",
       "advice": "HOLD",
-      "score": 5.07,
+      "score": 5.98,
       "theme": "OTHER/BROAD",
       "confidence": "MEDIUM"
     },
@@ -123,9 +115,33 @@
       "ticker": "QDVE.DE",
       "name": "iShares S&P 500 Info Tech Acc",
       "advice": "HOLD",
-      "score": 5.02,
+      "score": 5.66,
       "theme": "TECH-THEMATIC",
+      "confidence": "MEDIUM"
+    },
+    {
+      "ticker": "DFEN.DE",
+      "name": "VanEck Defense Acc",
+      "advice": "HOLD",
+      "score": 5.62,
+      "theme": "OTHER/BROAD",
       "confidence": "HIGH"
+    },
+    {
+      "ticker": "EWSP.AS",
+      "name": "iShares S&P 500 Equal Weight UCITS ETF USD (Acc)",
+      "advice": "HOLD",
+      "score": 5.29,
+      "theme": "SP500-SECTOR",
+      "confidence": "MEDIUM"
+    },
+    {
+      "ticker": "XCHA.DE",
+      "name": "Xtrackers CSI 300 China Acc",
+      "advice": "HOLD",
+      "score": 5.08,
+      "theme": "OTHER/BROAD",
+      "confidence": "MEDIUM"
     },
     {
       "ticker": "BNKE.PA",
@@ -152,14 +168,6 @@
       "confidence": "HIGH"
     },
     {
-      "ticker": "DFEN.DE",
-      "name": "VanEck Defense Acc",
-      "advice": "HOLD",
-      "score": 5.0,
-      "theme": "OTHER/BROAD",
-      "confidence": "HIGH"
-    },
-    {
       "ticker": "SC0U.DE",
       "name": "Invesco STOXX Europe 600 Optimised Banks UCITS ETF",
       "advice": "HOLD",
@@ -168,26 +176,18 @@
       "confidence": "HIGH"
     },
     {
-      "ticker": "XCHA.DE",
-      "name": "Xtrackers CSI 300 China Acc",
-      "advice": "HOLD",
-      "score": 5.0,
-      "theme": "OTHER/BROAD",
-      "confidence": "HIGH"
+      "ticker": "ECGH.L",
+      "name": "L&G Multi-Strategy Enhanced Commodities GBP Hedged Acc UCITS",
+      "advice": "SELL",
+      "score": 3.81,
+      "theme": "COMMODITY",
+      "confidence": "MEDIUM"
     },
     {
       "ticker": "LYTR.DE",
       "name": "Lyxor Commodities Refinitiv/CoreCommodity CRB TR UCITS ETF -",
-      "advice": "SELL",
-      "score": 3.79,
-      "theme": "COMMODITY",
-      "confidence": "HIGH"
-    },
-    {
-      "ticker": "ECGH.L",
-      "name": "L&G Multi-Strategy Enhanced Commodities GBP Hedged Acc UCITS",
       "advice": "STRONG_SELL",
-      "score": 2.62,
+      "score": 2.17,
       "theme": "COMMODITY",
       "confidence": "HIGH"
     }
